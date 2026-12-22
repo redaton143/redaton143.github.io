@@ -1,2 +1,3 @@
 title: My News Site
 theme: minima
+exclude: [newsroom]
