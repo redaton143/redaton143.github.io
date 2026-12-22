@@ -1,0 +1,20 @@
+# International, Middle East sections
+https://feeds.bbci.co.uk/news/world/middle_east/rss.xml
+https://www.theguardian.com/world/middleeast/rss
+https://feeds.washingtonpost.com/rss/world/middle-east
+https://www.france24.com/en/middle-east/rss
+http://www.france24.com/ar/middle-east/rss
+https://www.rfi.fr/fr/moyen-orient/rss
+# Regional outlets
+https://www.aljazeera.com/xml/rss/all.xml
+https://www.middleeasteye.net/rss
+https://www.al-monitor.com/rss
+https://www.timesofisrael.com/feed/
+https://www.jpost.com/rss/rssfeedsheadlines.aspx
+https://egyptianstreets.com/feed
+# Morocco
+https://en.hespress.com/feed
+https://www.hespress.com/feed
+https://aujourdhui.ma/feed
+https://www.akhbarona.com/feed/index.rss
+https://moroccotimes.tv/feed
