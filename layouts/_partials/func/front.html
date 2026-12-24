@@ -1,0 +1,26 @@
+{{- /* The seven front-page posts, most prominent first.
+       Window: today and the frontPageDays days before it, ranked by importance
+       then date. Older posts only complete the page: newest day first, then
+       importance. A post without importance ranks below those that have one. */ -}}
+{{- $size := 7 -}}
+{{- $since := now.UTC.AddDate 0 0 (sub 0 site.Params.frontPageDays) | time.Format "2006-01-02" -}}
+{{- $recent := slice -}}
+{{- $older := slice -}}
+{{- range partialCached "func/posts.html" site site.Language.Name -}}
+  {{- $day := .Date.UTC.Format "2006-01-02" -}}
+  {{- $rank := printf "%06.2f" (float (.Params.importance | default 0)) -}}
+  {{- if ge $day $since -}}
+    {{- $recent = $recent | append (dict "page" . "key" (printf "%s %012d" $rank .Date.Unix)) -}}
+  {{- else -}}
+    {{- $older = $older | append (dict "page" . "key" (printf "%s %s %012d" $day $rank .Date.Unix)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $all := sort $recent "key" "desc" -}}
+{{- if site.Params.frontPageFill -}}
+  {{- $all = $all | append (sort $older "key" "desc") -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- range first $size $all -}}
+  {{- $out = $out | append .page -}}
+{{- end -}}
+{{- return $out -}}

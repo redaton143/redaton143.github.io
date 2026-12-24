@@ -1,0 +1,60 @@
+# PROVISIONAL TRANSLATION, to be replaced by the final texts.
+# Section and page names. The key is the page's folder or file name.
+middle-east = "Moyen-Orient"
+north-africa = "Afrique du Nord"
+world = "Monde"
+the-record = "Documents officiels"
+archive = "Archives"
+how-we-work = "Notre méthode"
+corrections = "Corrections"
+contact = "Contact"
+
+# Masthead and footer
+tagline = "L’actualité, sources à l’appui."
+ear-start = "Écrit par IA. Toutes les sources affichées."
+ear-end = "Faits vérifiés. Propos attribués."
+disclosure = "Les articles sont écrits avec l’IA. Les éditions française et arabe sont des traductions par IA du texte anglais."
+rss = "Flux RSS"
+
+# Front page and lists
+also-today = "Aussi aujourd’hui"
+all-stories = "Tous les articles dans les archives"
+no-stories = "Aucun article pour l’instant."
+newer = "Plus récents"
+older = "Plus anciens"
+page-of = "Page {{ .page }} sur {{ .total }}"
+
+# Article
+sources = "Sources"
+official-source = "Source officielle"
+media = "Média"
+also-in = "Aussi en"
+caption-illustration = "Illustration : générée par IA, ce n’est pas une photographie"
+caption-photo = "Photo : {{ .credit }}"
+comma = ", "
+
+# Reader and controls
+back = "Retour"
+listen = "Écouter"
+stop = "Arrêter"
+night = "Nuit"
+day = "Jour"
+smaller-text = "texte plus petit"
+larger-text = "texte plus grand"
+text-size = "Taille du texte"
+loading = "Chargement…"
+
+# Labels read by screen readers
+skip = "Aller au contenu"
+nav-sections = "Rubriques"
+nav-language = "Langue"
+nav-footer = "À propos du site"
+nav-pages = "Pages"
+
+# 404
+not-found = "Page introuvable"
+not-found-text = "Cette page n’existe pas ou a été déplacée."
+go-home = "Aller à la une"
+
+# Shown only in local preview
+held = "À relire : cette page n’est pas publiée en production."

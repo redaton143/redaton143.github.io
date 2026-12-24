@@ -1,0 +1,18 @@
+{{- /* The paginated posts of a section page. Hugo keeps the first pager made
+       for a page, so <head> and body must both get it here. */ -}}
+{{- $posts := partialCached "func/posts.html" site site.Language.Name -}}
+{{- $size := 20 -}}
+{{- if eq .Section "the-record" -}}
+  {{- $posts = partial "func/primary.html" . -}}
+{{- else if in site.Params.desks .Section -}}
+  {{- $size = 12 -}}
+  {{- $desk := .Section -}}
+  {{- $some := first 0 $posts -}}
+  {{- range $posts -}}
+    {{- if eq (partial "func/desk.html" .) $desk -}}
+      {{- $some = $some | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $posts = $some -}}
+{{- end -}}
+{{- return (.Paginate $posts $size) -}}

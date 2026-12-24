@@ -1,0 +1,37 @@
+{{- /* The article. The reader overlay fetches the page and lifts this element
+       out of it, so everything an article needs is inside. */ -}}
+{{- $page := . -}}
+{{- $desk := partial "func/desk.html" . -}}
+<article class="story" data-story>
+  <header class="story__head">
+    {{- if partial "func/unreviewed.html" . }}
+    <p class="held">{{ T "held" }}</p>
+    {{- end }}
+    <p class="kicker"><a href="{{ (site.GetPage (printf "/%s" $desk)).RelPermalink }}">{{ T $desk }}</a>
+      {{- if eq .Params.basis "primary" }} <span class="official">{{ T "official-source" }}</span>{{ end }}</p>
+    <h1 class="story__title">{{ .Title }}</h1>
+    {{- with .Description }}
+    <p class="story__deck">{{ . }}</p>
+    {{- end }}
+    <div class="story__meta">
+      {{ partial "date.html" . }}
+      {{- $others := slice }}
+      {{- range partial "func/translations.html" . }}
+        {{- if and .same (ne .language.Name $page.Language.Name) }}{{ $others = $others | append . }}{{ end }}
+      {{- end }}
+      {{- with $others }}
+      <span class="story__langs">{{ T "also-in" }}
+        {{- range . }} <a href="{{ .page.RelPermalink }}" lang="{{ .language.Name }}" hreflang="{{ .language.Name }}" data-lang>{{ .language.Label }}</a>{{ end -}}
+      </span>
+      {{- end }}
+      {{ partial "tools.html" . }}
+    </div>
+    {{- with .Params.sources }}
+    {{ partial "sources.html" . }}
+    {{- end }}
+  </header>
+  {{- with partial "func/image.html" . }}
+  {{ partial "figure.html" (dict "image" . "ratio" "full" "sizes" "(min-width: 900px) 820px, 92vw" "eager" true) }}
+  {{- end }}
+  <div class="story__body prose" data-story-body>{{ .Content }}</div>
+</article>
