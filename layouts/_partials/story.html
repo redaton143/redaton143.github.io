@@ -4,7 +4,7 @@
 {{- $desk := partial "func/desk.html" . -}}
 <article class="story" data-story>
   <header class="story__head">
-    {{- if .Params.needs_review }}
+    {{- if partial "func/unreviewed.html" . }}
     <p class="held">{{ T "held" }}</p>
     {{- end }}
     <p class="kicker"><a href="{{ (site.GetPage (printf "/%s" $desk)).RelPermalink }}">{{ T $desk }}</a>

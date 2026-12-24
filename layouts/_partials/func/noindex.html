@@ -1,2 +1,2 @@
 {{- /* Pages search engines must skip: samples, placeholders, previews, 404. */ -}}
-{{- return (or .Params.sample .Params.placeholder .Params.needs_review (eq .Kind "404") (eq .Layout "notfound")) -}}
+{{- return (or .Params.sample .Params.placeholder (partial "func/unreviewed.html" .) (eq .Kind "404") (eq .Layout "notfound")) -}}

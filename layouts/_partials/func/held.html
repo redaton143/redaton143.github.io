@@ -1,4 +1,3 @@
-{{- /* True when a page must not appear in production. Any value other than an
-       absent or false needs_review holds the page back, including a quoted
-       string, so a badly typed field never publishes an unreviewed story. */ -}}
-{{- return (and hugo.IsProduction (.Params.needs_review | default false)) -}}
+{{- /* True when a page must be left out: production never has unreviewed articles,
+       a local preview (hugo server) shows them. */ -}}
+{{- return (and hugo.IsProduction (partial "func/unreviewed.html" .)) -}}
