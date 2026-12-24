@@ -1,0 +1,49 @@
+{{ define "main" }}
+{{- $front := partial "func/front.html" . -}}
+{{- $record := first 3 (partial "func/primary.html" .) -}}
+<div class="sheet front">
+  {{- with index $front 0 }}
+  <section class="front__banner">
+    {{ partial "card.html" (dict "page" . "style" "banner" "rank" 0 "ratio" "16-9" "sizes" "(min-width: 1180px) 1100px, 92vw" "eager" true) }}
+  </section>
+  {{- else }}
+  <p class="empty">{{ T "no-stories" }}</p>
+  {{- end }}
+
+  {{- with index $front 1 }}
+  {{- $also := first 2 (after 2 $front) }}
+  <section class="front__second{{ if not $also }} front__second--alone{{ end }}">
+    {{ partial "card.html" (dict "page" . "style" "lead" "rank" 1 "ratio" "3-2" "sizes" "(min-width: 1180px) 720px, (min-width: 700px) 62vw, 92vw" "dwell" true) }}
+    {{- with $also }}
+    <div class="also">
+      <h2 class="also__title">{{ T "also-today" }}</h2>
+      {{- range $i, $page := . }}
+      {{ partial "card.html" (dict "page" $page "style" "brief" "level" 3 "rank" (add 2 $i) "dwell" true) }}
+      {{- end }}
+    </div>
+    {{- end }}
+  </section>
+  {{- end }}
+
+  {{- with first 3 (after 4 $front) }}
+  <section class="columns">
+    {{- range $i, $page := . }}
+    {{ partial "card.html" (dict "page" $page "style" "column" "rank" (add 4 $i) "ratio" "4-3" "sizes" "(min-width: 1180px) 350px, (min-width: 700px) 30vw, 92vw" "dwell" true) }}
+    {{- end }}
+  </section>
+  {{- end }}
+
+  {{- with $record }}
+  <section class="record" aria-labelledby="record">
+    <h2 class="record__title" id="record"><a href="{{ (site.GetPage "/the-record").RelPermalink }}">{{ T "the-record" }}</a></h2>
+    <div class="columns columns--bare">
+      {{- range $i, $page := . }}
+      {{ partial "card.html" (dict "page" $page "style" "record" "level" 3 "rank" (add 7 $i) "dwell" true) }}
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  <p class="more"><a href="{{ (site.GetPage "/archive").RelPermalink }}">{{ T "all-stories" }}</a></p>
+</div>
+{{ end }}

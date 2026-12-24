@@ -1,0 +1,14 @@
+{{- /* /404.html, served by the host for any unknown address, so it speaks all
+       three languages. T only knows the current one: read the i18n files. */ -}}
+{{ define "main" }}
+<div class="sheet text">
+  <h1 class="text__title">404</h1>
+  {{- range sort site.Home.AllTranslations "Language.Weight" }}
+  <section lang="{{ .Language.Name }}" dir="{{ .Language.Direction }}">
+    {{- $strings := os.ReadFile (printf "i18n/%s.toml" .Language.Name) | transform.Unmarshal (dict "format" "toml") }}
+    <h2>{{ index $strings "not-found" }}</h2>
+    <p>{{ index $strings "not-found-text" }} <a href="{{ .RelPermalink }}">{{ index $strings "go-home" }}</a></p>
+  </section>
+  {{- end }}
+</div>
+{{ end }}

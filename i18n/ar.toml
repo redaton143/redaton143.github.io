@@ -1,0 +1,60 @@
+# PROVISIONAL TRANSLATION, to be replaced by the final texts.
+# Section and page names. The key is the page's folder or file name.
+middle-east = "الشرق الأوسط"
+north-africa = "شمال أفريقيا"
+world = "العالم"
+the-record = "السجل الرسمي"
+archive = "الأرشيف"
+how-we-work = "كيف نعمل"
+corrections = "تصويبات"
+contact = "اتصل بنا"
+
+# Masthead and footer
+tagline = "الأخبار، ومصادرها ظاهرة"
+ear-start = "مكتوب بالذكاء الاصطناعي. كل المصادر معروضة."
+ear-end = "وقائع مدققة. أقوال منسوبة إلى أصحابها."
+disclosure = "تُكتب المقالات بالذكاء الاصطناعي. النسختان الفرنسية والعربية ترجمة بالذكاء الاصطناعي للنص الإنجليزي."
+rss = "خلاصة RSS"
+
+# Front page and lists
+also-today = "أيضًا اليوم"
+all-stories = "كل المقالات في الأرشيف"
+no-stories = "لا توجد مقالات بعد."
+newer = "الأحدث"
+older = "الأقدم"
+page-of = "صفحة {{ .page }} من {{ .total }}"
+
+# Article
+sources = "المصادر"
+official-source = "مصدر رسمي"
+media = "وسيلة إعلام"
+also-in = "متوفر أيضًا بـ"
+caption-illustration = "رسم توضيحي: مولَّد بالذكاء الاصطناعي، وليس صورة فوتوغرافية"
+caption-photo = "الصورة: {{ .credit }}"
+comma = "، "
+
+# Reader and controls
+back = "رجوع"
+listen = "استماع"
+stop = "إيقاف"
+night = "ليل"
+day = "نهار"
+smaller-text = "نص أصغر"
+larger-text = "نص أكبر"
+text-size = "حجم النص"
+loading = "جارٍ التحميل…"
+
+# Labels read by screen readers
+skip = "انتقل إلى المحتوى"
+nav-sections = "الأقسام"
+nav-language = "اللغة"
+nav-footer = "عن الموقع"
+nav-pages = "الصفحات"
+
+# 404
+not-found = "الصفحة غير موجودة"
+not-found-text = "هذه الصفحة غير موجودة أو نُقلت."
+go-home = "إلى الصفحة الأولى"
+
+# Shown only in local preview
+held = "بحاجة إلى مراجعة: لا تُنشر هذه الصفحة في الموقع الفعلي."

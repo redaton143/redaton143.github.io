@@ -1,0 +1,4 @@
+{{- /* True when a page must not appear in production. Any value other than an
+       absent or false needs_review holds the page back, including a quoted
+       string, so a badly typed field never publishes an unreviewed story. */ -}}
+{{- return (and hugo.IsProduction (.Params.needs_review | default false)) -}}

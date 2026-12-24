@@ -1,0 +1,19 @@
+{{- /* One entry per language, in order: page = this page in that language or
+       that language's front page; same = true for the former. */ -}}
+{{- $here := . -}}
+{{- $out := slice -}}
+{{- range sort site.Home.AllTranslations "Language.Weight" -}}
+  {{- $home := . -}}
+  {{- $page := $home -}}
+  {{- $same := false -}}
+  {{- if not (or (eq $here.Kind "404") (eq $here.Layout "notfound")) -}}
+    {{- range $here.AllTranslations -}}
+      {{- if and (eq .Language.Name $home.Language.Name) (not (partial "func/held.html" .)) -}}
+        {{- $page = . -}}
+        {{- $same = true -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $out = $out | append (dict "language" .Language "page" $page "same" $same) -}}
+{{- end -}}
+{{- return $out -}}
