@@ -51,13 +51,6 @@ An article with a `sources` list should not repeat its sources at the end of the
 
 ## Common tasks
 
-Delete the sample posts and their pictures:
-
-```
-grep -rlx 'sample: true' content | xargs rm
-rm assets/images/sample-*.webp
-```
-
 Host the fonts yourself: see `layouts/_partials/fonts.html`.
 
 Move to another host: change `baseURL` in `hugo.toml` and replace
