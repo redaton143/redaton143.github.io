@@ -1,0 +1,27 @@
+{{ define "main" }}
+{{- $pager := partial "func/pager.html" . -}}
+{{- $isDesk := in site.Params.desks .Section -}}
+<div class="sheet listing">
+  <h1 class="listing__title">{{ T .Section }}</h1>
+  {{- with $pager.Pages }}
+  <div class="{{ if $isDesk }}columns columns--grid{{ else }}rows{{ end }}">
+    {{- range . }}
+    {{- if $isDesk }}
+    {{ partial "card.html" (dict "page" . "style" "column" "ratio" "4-3" "sizes" "(min-width: 1180px) 350px, (min-width: 700px) 30vw, 92vw" "dwell" true) }}
+    {{- else }}
+    {{ partial "card.html" (dict "page" . "style" "row") }}
+    {{- end }}
+    {{- end }}
+  </div>
+  {{- else }}
+  <p class="empty">{{ T "no-stories" }}</p>
+  {{- end }}
+  {{- if gt $pager.TotalPages 1 }}
+  <nav class="pager" aria-label="{{ T "nav-pages" }}">
+    {{- with $pager.Prev }}<a rel="prev" href="{{ .URL }}">{{ T "newer" }}</a>{{ else }}<span></span>{{ end }}
+    <span>{{ T "page-of" (dict "page" $pager.PageNumber "total" $pager.TotalPages) }}</span>
+    {{- with $pager.Next }}<a rel="next" href="{{ .URL }}">{{ T "older" }}</a>{{ else }}<span></span>{{ end }}
+  </nav>
+  {{- end }}
+</div>
+{{ end }}

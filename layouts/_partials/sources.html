@@ -1,0 +1,34 @@
+{{- /* Source chips. Context: the `sources` list of a post, each entry with
+       name, url and type (media | official). A name or a url is enough. */ -}}
+<div class="sources">
+  <h2 class="sources__title">{{ T "sources" }}</h2>
+  <ul class="chips">
+    {{- range $i, $source := . }}
+    {{- if not (reflect.IsMap $source) }}
+      {{- $text := printf "%v" $source }}
+      {{- $source = cond (strings.HasPrefix $text "http") (dict "url" $text) (dict "name" $text) }}
+    {{- end }}
+    {{- $name := $source.name }}
+    {{- if and (not $name) $source.url }}
+      {{- /* No name: show the site. An address that cannot be read is shown whole. */ -}}
+      {{- $parsed := try (urls.Parse $source.url) }}
+      {{- $name = $source.url }}
+      {{- if not $parsed.Err }}{{ $name = $parsed.Value.Host | default $name }}{{ end }}
+    {{- end }}
+    {{- $type := "" }}
+    {{- if eq $source.type "official" }}{{ $type = T "official-source" }}{{ else if eq $source.type "media" }}{{ $type = T "media" }}{{ end }}
+    {{- with $name }}
+    <li class="peek{{ if eq $source.type "official" }} peek--official{{ end }}" data-peek>
+      {{- if $source.url }}
+      <a class="chip" href="{{ $source.url }}" rel="noopener external"{{ if $type }} aria-describedby="peek-{{ $i }}"{{ end }}>{{ . }}</a>
+      {{- else }}
+      <span class="chip" tabindex="0"{{ if $type }} aria-describedby="peek-{{ $i }}"{{ end }}>{{ . }}</span>
+      {{- end }}
+      {{- with $type }}
+      <span class="peek__tip" role="tooltip" id="peek-{{ $i }}"><span class="peek__type">{{ . }}</span> <span>{{ $name }}</span></span>
+      {{- end }}
+    </li>
+    {{- end }}
+    {{- end }}
+  </ul>
+</div>

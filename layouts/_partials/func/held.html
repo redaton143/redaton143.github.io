@@ -1,0 +1,3 @@
+{{- /* True when a page must be left out: production never has unreviewed articles,
+       a local preview (hugo server) shows them. */ -}}
+{{- return (and hugo.IsProduction (partial "func/unreviewed.html" .)) -}}

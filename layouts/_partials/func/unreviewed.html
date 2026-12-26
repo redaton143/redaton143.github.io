@@ -1,0 +1,7 @@
+{{- /* True for an article that is not cleared for publication. Only a literal
+       needs_review: false clears it. A missing, empty, quoted or misspelt field
+       counts as true, so nothing goes out by omission. Other pages (front page,
+       sections, How we work...) have no such field and are never held. */ -}}
+{{- $isArticle := and .IsPage (eq .Section "posts") -}}
+{{- $cleared := eq (printf "%T %v" .Params.needs_review .Params.needs_review) "bool false" -}}
+{{- return (and $isArticle (not $cleared)) -}}

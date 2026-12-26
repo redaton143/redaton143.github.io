@@ -1,0 +1,18 @@
+{{- /* A held page renders nothing, and Hugo writes no file for empty output. */ -}}
+{{- if not (partial "func/held.html" .) -}}
+<!doctype html>
+<html lang="{{ .Language.Name }}" dir="{{ .Language.Direction }}">
+<head>
+{{ partial "head.html" . }}
+</head>
+<body>
+<a class="skip" href="#main">{{ T "skip" }}</a>
+{{ partial "header.html" . }}
+<main id="main" tabindex="-1">
+{{ block "main" . }}{{ end }}
+</main>
+{{ partial "footer.html" . }}
+{{ partial "reader.html" . }}
+</body>
+</html>
+{{- end -}}

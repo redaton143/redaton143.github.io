@@ -1,0 +1,59 @@
+# Section and page names. The key is the page's folder or file name.
+middle-east = "Middle East"
+north-africa = "North Africa"
+world = "World"
+the-record = "The Record"
+archive = "Archive"
+how-we-work = "How we work"
+corrections = "Corrections"
+contact = "Contact"
+
+# Masthead and footer
+tagline = "The news, with its sources showing."
+ear-start = "AI-written. Every source shown."
+ear-end = "Fact-checked. Claims attributed."
+disclosure = "Articles are written with AI. French and Arabic editions are AI translations of the English text."
+rss = "RSS feed"
+
+# Front page and lists
+also-today = "Also today"
+all-stories = "All stories in the archive"
+no-stories = "No stories yet."
+newer = "Newer"
+older = "Older"
+page-of = "Page {{ .page }} of {{ .total }}"
+
+# Article
+sources = "Sources"
+official-source = "Official source"
+media = "Media"
+also-in = "Also in"
+caption-illustration = "Illustration: AI-generated, not a photograph"
+caption-photo = "Photo: {{ .credit }}"
+comma = ", "
+
+# Reader and controls
+back = "Back"
+listen = "Listen"
+stop = "Stop"
+night = "Night"
+day = "Day"
+smaller-text = "smaller text"
+larger-text = "larger text"
+text-size = "Text size"
+loading = "Loading…"
+
+# Labels read by screen readers
+skip = "Skip to content"
+nav-sections = "Sections"
+nav-language = "Language"
+nav-footer = "About this site"
+nav-pages = "Pages"
+
+# 404
+not-found = "Page not found"
+not-found-text = "This page does not exist or has moved."
+go-home = "Go to the front page"
+
+# Shown only in local preview
+held = "Needs review: this page is not built in production."

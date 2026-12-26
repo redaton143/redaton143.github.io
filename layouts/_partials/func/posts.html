@@ -1,0 +1,10 @@
+{{- /* The posts of the current language, newest first, without the held ones.
+       Every list, feed and sitemap must start from here.
+       Call: partialCached "func/posts.html" site site.Language.Name */ -}}
+{{- $out := first 0 .RegularPages -}}
+{{- range (where .RegularPages "Section" "posts").ByDate.Reverse -}}
+  {{- if not (partial "func/held.html" .) -}}
+    {{- $out = $out | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

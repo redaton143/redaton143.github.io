@@ -1,0 +1,21 @@
+{{- /* image: result of func/image.html; ratio; sizes; eager */ -}}
+{{- $res := .image.res -}}
+<figure class="figure figure--{{ .ratio }}">
+  {{- if reflect.IsImageResourceProcessable $res }}
+  {{- $set := slice }}
+  {{- $src := $res }}
+  {{- range slice 480 800 1200 1800 }}
+    {{- if lt . $res.Width }}
+      {{- $src = $res.Resize (printf "%dx webp" .) }}
+      {{- $set = $set | append (printf "%s %dw" $src.RelPermalink .) }}
+    {{- end }}
+  {{- end }}
+  {{- if not $set }}{{ $src = $res.Resize (printf "%dx webp" $res.Width) }}{{ end }}
+  <img src="{{ $src.RelPermalink }}"{{ with $set }} srcset="{{ delimit . ", " }}" sizes="{{ $.sizes }}"{{ end }} width="{{ $res.Width }}" height="{{ $res.Height }}" alt="{{ .image.alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+  {{- else }}
+  <img src="{{ $res.RelPermalink }}" alt="{{ .image.alt }}"{{ if not .eager }} loading="lazy"{{ end }} decoding="async">
+  {{- end }}
+  {{- with .image.caption }}
+  <figcaption>{{ . }}</figcaption>
+  {{- end }}
+</figure>

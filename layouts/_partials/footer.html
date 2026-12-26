@@ -1,0 +1,16 @@
+<footer class="foot sheet">
+  <p class="foot__note">{{ T "disclosure" }}</p>
+  <nav aria-label="{{ T "nav-footer" }}">
+    <ul class="foot__links">
+      {{- range site.Params.footerNav }}
+      {{- $key := . }}
+      {{- with site.GetPage (printf "/%s" .) }}
+      <li><a href="{{ .RelPermalink }}">{{ T $key }}</a></li>
+      {{- end }}
+      {{- end }}
+      {{- with site.Home.OutputFormats.Get "rss" }}
+      <li><a href="{{ .RelPermalink }}">{{ T "rss" }}</a></li>
+      {{- end }}
+    </ul>
+  </nav>
+</footer>

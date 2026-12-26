@@ -1,0 +1,12 @@
+{{- /* The only third-party request of the site. To host the fonts yourself:
+       put the files in static/fonts/, replace these links by @font-face rules
+       with the same family names, and nothing else changes. */ -}}
+{{- $families := slice "UnifrakturCook:wght@700" "Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400" -}}
+{{- if eq .Language.Name "ar" -}}
+  {{- $families = $families | append "Noto+Naskh+Arabic:wght@400;700" -}}
+{{- else -}}
+  {{- $families = $families | append "Playfair+Display:wght@700;900" -}}
+{{- end -}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="{{ printf "https://fonts.googleapis.com/css2?family=%s&display=swap" (delimit $families "&family=") | safeURL }}">

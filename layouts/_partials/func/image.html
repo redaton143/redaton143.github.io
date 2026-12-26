@@ -1,0 +1,31 @@
+{{- /* The image of a post as a dict (res, alt, kind, caption), or false.
+       src is looked up in the post's own folder, then in assets/. Remote
+       images are refused: the site makes no third-party requests. */ -}}
+{{- $out := false -}}
+{{- $page := . -}}
+{{- with .Params.image -}}
+  {{- $image := . -}}
+  {{- if not (reflect.IsMap .) -}}{{- $image = dict "src" (printf "%v" .) -}}{{- end -}}
+  {{- with $image.src -}}
+    {{- $res := false -}}
+    {{- if not (or (strings.HasPrefix . "http:") (strings.HasPrefix . "https:") (strings.HasPrefix . "//")) -}}
+      {{- $res = or ($page.Resources.Get .) (resources.Get .) -}}
+    {{- end -}}
+    {{- if $res -}}
+      {{- $credit := slice -}}
+      {{- with $image.credit -}}{{- $credit = $credit | append . -}}{{- end -}}
+      {{- with $image.licence -}}{{- $credit = $credit | append . -}}{{- end -}}
+      {{- $credit = delimit $credit (T "comma") -}}
+      {{- $caption := $credit -}}
+      {{- if eq $image.kind "illustration" -}}
+        {{- $caption = T "caption-illustration" -}}
+      {{- else if and (eq $image.kind "photo") $credit -}}
+        {{- $caption = T "caption-photo" (dict "credit" $credit) -}}
+      {{- end -}}
+      {{- $out = dict "res" $res "alt" ($image.alt | default "") "kind" $image.kind "caption" $caption -}}
+    {{- else -}}
+      {{- warnf "%s: image %q not found in the post folder or in assets/; showing the text-only version" $page.Path . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $out -}}

@@ -1,0 +1,95 @@
+{{- $title := .Title -}}
+{{- if .IsSection -}}{{- $title = T .Section -}}{{- else if eq .Kind "404" -}}{{- $title = T "not-found" -}}{{- end -}}
+{{- $full := printf "%s · %s" $title site.Title -}}
+{{- if .IsHome -}}{{- $full = printf "%s · %s" site.Title (strings.TrimSuffix "." (T "tagline")) -}}{{- $title = site.Title -}}{{- end -}}
+{{- $description := .Description | default (T "tagline") -}}
+{{- $isPost := and .IsPage (eq .Section "posts") -}}
+{{- $url := .Permalink -}}
+{{- $number := 1 -}}
+{{- if .IsSection -}}
+  {{- $pager := partial "func/pager.html" . -}}
+  {{- $number = $pager.PageNumber -}}
+  {{- if gt $number 1 -}}
+    {{- $url = $pager.URL | absURL -}}
+    {{- $full = printf "%s · %s · %s" $title (T "page-of" (dict "page" $number "total" $pager.TotalPages)) site.Title -}}
+  {{- end -}}
+{{- end -}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $full }}</title>
+<meta name="description" content="{{ $description }}">
+{{- if partial "func/noindex.html" . }}
+<meta name="robots" content="noindex">
+{{- else }}
+<link rel="canonical" href="{{ $url }}">
+{{- /* Pages 2 and up of a list have no counterpart in the other languages. */ -}}
+{{- end }}
+{{- if and (ne .Kind "404") (ne .Layout "notfound") (eq $number 1) }}
+{{- range partial "func/translations.html" . }}
+{{- if .same }}
+<link rel="alternate" hreflang="{{ .language.Name }}" href="{{ .page.Permalink }}">
+{{- if eq .language.Name "en" }}
+<link rel="alternate" hreflang="x-default" href="{{ .page.Permalink }}">
+{{- end }}
+{{- end }}
+{{- end }}
+{{- end }}
+{{- with site.Home.OutputFormats.Get "rss" }}
+<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .RelPermalink }}">
+{{- end }}
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:type" content="{{ if $isPost }}article{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ $url }}">
+<meta property="og:locale" content="{{ index (dict "en" "en_GB" "fr" "fr_FR" "ar" "ar_AR") .Language.Name }}">
+{{- $card := "" -}}
+{{- $alt := site.Title -}}
+{{- if $isPost -}}
+  {{- with partial "func/image.html" . -}}
+    {{- if reflect.IsImageResourceProcessable .res -}}
+      {{- $card = (.res.Fill "1200x630 jpg").Permalink -}}
+      {{- $alt = .alt -}}
+    {{- end -}}
+  {{- end }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">
+<meta property="article:section" content="{{ T (partial "func/desk.html" .) }}">
+{{- range .Params.tags }}
+<meta property="article:tag" content="{{ . }}">
+{{- end }}
+{{- end }}
+<meta property="og:image" content="{{ $card | default ("og-default.png" | absURL) }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{{- with $alt }}
+<meta property="og:image:alt" content="{{ . }}">
+{{- end }}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9E7E2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1B1B19" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="{{ "favicon.png" | relURL }}">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+{{ partial "fonts.html" . }}
+{{- $css := resources.Get "css/main.css" }}
+{{- if hugo.IsProduction }}{{ $css = $css | minify | fingerprint }}{{ end }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}"{{ with $css.Data.Integrity }} integrity="{{ . }}"{{ end }}>
+{{- /* Runs before the first paint, so saved choices never flash. */}}
+<script>
+(function (root) {
+  root.classList.add('js');
+  try {
+    var theme = localStorage.getItem('pp-theme');
+    if (theme === 'night' || theme === 'day') root.dataset.theme = theme;
+    var size = +localStorage.getItem('pp-size');
+    if (size >= 15 && size <= 30) root.style.setProperty('--reader-size', size + 'px');
+    {{- if .IsHome }}
+    if (!sessionStorage.getItem('pp-seen')) root.classList.add('stage');
+    {{- end }}
+    sessionStorage.setItem('pp-seen', '1');
+  } catch (e) {}
+})(document.documentElement);
+</script>
+{{- $options := dict "target" "es2020" "minify" hugo.IsProduction }}
+{{- $js := resources.Get "js/main.js" | js.Build $options }}
+{{- if hugo.IsProduction }}{{ $js = $js | fingerprint }}{{ end }}
+<script defer src="{{ $js.RelPermalink }}"{{ with $js.Data.Integrity }} integrity="{{ . }}"{{ end }}></script>

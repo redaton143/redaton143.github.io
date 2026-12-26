@@ -1,0 +1,28 @@
+{{- /* One story in a list.
+       page   the post
+       style  banner | lead | brief | column | record | row
+       level  heading level, default 2
+       rank   place on the front page, 0 first (order of the staged fade-in)
+       ratio  crop of the image: "16-9", "3-2" or "4-3"; none = text only
+       sizes  the sizes attribute of the image
+       dwell  true = enlarges under a resting pointer or keyboard focus */ -}}
+{{- $page := .page -}}
+{{- $level := .level | default 2 -}}
+{{- $image := false -}}
+{{- if .ratio -}}{{- $image = partial "func/image.html" $page -}}{{- end -}}
+<article class="card card--{{ .style }}" data-card{{ if .dwell }} data-dwell{{ end }}{{ if isset . "rank" }} style="--rank: {{ .rank }}"{{ end }}>
+  <div class="card__head">
+    <p class="kicker">
+      {{- if ne .style "record" }}{{ T (partial "func/desk.html" $page) }}{{ end }}
+      {{- if in (slice "record" "row") .style }}{{ if eq $page.Params.basis "primary" }} <span class="official">{{ T "official-source" }}</span>{{ end }}{{ end -}}
+    </p>
+    <h{{ $level }} class="card__title"><a href="{{ $page.RelPermalink }}" data-read>{{ $page.Title }}</a></h{{ $level }}>
+    {{- with $page.Description }}
+    <p class="card__deck">{{ . }}</p>
+    {{- end }}
+    <p class="card__date">{{ partial "date.html" $page }}</p>
+  </div>
+  {{- with $image }}
+  {{ partial "figure.html" (dict "image" . "ratio" $.ratio "sizes" $.sizes "eager" $.eager) }}
+  {{- end }}
+</article>

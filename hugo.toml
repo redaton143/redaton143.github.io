@@ -1,0 +1,55 @@
+# The only host-specific value in the site. Moving host: change this line and
+# replace .github/workflows/deploy.yml.
+baseURL = "https://redaton143.github.io/"
+
+title = "Pressparency"
+timeZone = "UTC"
+enableRobotsTXT = true
+# No tag pages. Tags are still used in page metadata.
+disableKinds = ["taxonomy", "term"]
+
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = true
+
+[languages.en]
+  contentDir = "content/en"
+  label = "English"
+  locale = "en-GB"
+  direction = "ltr"
+  weight = 1
+
+[languages.fr]
+  contentDir = "content/fr"
+  label = "Français"
+  locale = "fr"
+  direction = "ltr"
+  weight = 2
+
+[languages.ar]
+  contentDir = "content/ar"
+  label = "العربية"
+  locale = "ar"
+  direction = "rtl"
+  weight = 3
+
+[outputs]
+  home = ["html", "rss"]
+  section = ["html"]
+
+# Hugo's own link and image hooks stop the whole build on a malformed address,
+# and generated articles sometimes contain one. Plain Markdown output does not.
+[markup.goldmark.renderHooks.link]
+  useEmbedded = "never"
+[markup.goldmark.renderHooks.image]
+  useEmbedded = "never"
+
+[params]
+  # Values allowed in a post's `section`. Anything else counts as the last one.
+  desks = ["middle-east", "north-africa", "world"]
+  nav = ["middle-east", "north-africa", "world", "the-record", "how-we-work"]
+  footerNav = ["archive", "how-we-work", "corrections", "contact"]
+  # The front page ranks posts from today and this many days before it (UTC).
+  frontPageDays = 3
+  # When that window holds fewer than 7 posts, complete the page with the most
+  # recent older ones, ranked below. false = leave the places empty.
+  frontPageFill = true

@@ -1,0 +1,38 @@
+{{- $here := . -}}
+{{- $home := site.Home.RelPermalink -}}
+<header class="mast sheet">
+  <div class="strip">
+    <time class="strip__date" datetime="{{ now.UTC.Format "2006-01-02" }}">{{ time.Format "2 January 2006" now.UTC }}</time>
+    <nav aria-label="{{ T "nav-language" }}">
+      <ul class="langs">
+        {{- range partial "func/translations.html" . }}
+        <li><a href="{{ .page.RelPermalink }}" lang="{{ .language.Name }}" hreflang="{{ .language.Name }}"
+          {{- if eq .language.Name $here.Language.Name }} aria-current="true"{{ else }} data-lang{{ end }}>{{ .language.Label }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+    <button class="button" type="button" data-theme-toggle data-night="{{ T "night" }}" data-day="{{ T "day" }}" hidden>{{ T "night" }}</button>
+  </div>
+  <div class="mast__row">
+    <p class="ear">{{ T "ear-start" }}</p>
+    <div class="mast__name">
+      {{- $tag := cond .IsHome "h1" "p" }}
+      {{ printf "<%s class=\"wordmark\" lang=\"en\" dir=\"ltr\">" $tag | safeHTML }}<a href="{{ $home }}">Pressparency</a>{{ printf "</%s>" $tag | safeHTML }}
+      <p class="tagline">{{ T "tagline" }}</p>
+    </div>
+    <p class="ear">{{ T "ear-end" }}</p>
+  </div>
+</header>
+<nav class="bar" aria-label="{{ T "nav-sections" }}" data-bar>
+  <div class="sheet bar__inner">
+    <a class="bar__name" href="{{ $home }}" lang="en" dir="ltr">Pressparency</a>
+    <ul class="bar__links">
+      {{- range site.Params.nav }}
+      {{- $key := . }}
+      {{- with site.GetPage (printf "/%s" .) }}
+      <li><a href="{{ .RelPermalink }}"{{ if eq . $here }} aria-current="page"{{ end }}>{{ T $key }}</a></li>
+      {{- end }}
+      {{- end }}
+    </ul>
+  </div>
+</nav>

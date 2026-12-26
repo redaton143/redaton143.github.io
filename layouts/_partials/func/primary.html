@@ -1,0 +1,2 @@
+{{- /* The posts told from an official source (basis: primary), newest first. */ -}}
+{{- return (where (partialCached "func/posts.html" site site.Language.Name) "Params.basis" "primary") -}}
