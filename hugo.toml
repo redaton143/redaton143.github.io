@@ -5,7 +5,7 @@ baseURL = "https://redaton143.github.io/"
 title = "Pressparency"
 timeZone = "UTC"
 enableRobotsTXT = true
-# No tag pages. Tags are still used in page metadata.
+# No tag pages. Tags are used in page metadata and to find related stories.
 disableKinds = ["taxonomy", "term"]
 
 defaultContentLanguage = "en"
@@ -42,6 +42,25 @@ defaultContentLanguageInSubdir = true
   useEmbedded = "never"
 [markup.goldmark.renderHooks.image]
   useEmbedded = "never"
+
+# "More on this story", under each article. A story needs at least one tag in
+# common to pass the threshold; the rest only affects the order.
+# Hugo's own "section" is the folder ("posts"), the same for every article. The
+# news section (middle-east...) is weighed in layouts/_partials/func/related.html.
+[related]
+  threshold = 80
+  includeNewer = true
+  toLower = true
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "section"
+    weight = 20
+  [[related.indices]]
+    name = "date"
+    weight = 10
+    pattern = "2006-01"
 
 [params]
   # Values allowed in a post's `section`. Anything else counts as the last one.

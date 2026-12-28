@@ -1,0 +1,9 @@
+{{- /* "More on this story", under an article. Nothing at all without a match. */ -}}
+{{- with partial "func/related.html" . }}
+<section class="related" aria-labelledby="related-title">
+  <h2 class="related__title" id="related-title">{{ T "related" }}</h2>
+  {{- range . }}
+  {{ partial "card.html" (dict "page" . "style" "row" "level" 3) }}
+  {{- end }}
+</section>
+{{- end }}

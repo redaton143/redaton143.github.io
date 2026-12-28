@@ -1,0 +1,24 @@
+{{- /* Up to 3 articles related to this one, closest first. Hugo finds them (see
+       [related] in hugo.toml), in the same language and without the article
+       itself. Only articles cleared for publication are kept, even in a preview.
+       Order: shared tags, then same news section, then Hugo's own order (same
+       month, newest first), which sort leaves as it is between equals. */ -}}
+{{- $desk := partial "func/desk.html" . -}}
+{{- $tags := slice -}}
+{{- range partial "func/tags.html" . -}}{{- $tags = $tags | append (lower .) -}}{{- end -}}
+{{- $found := slice -}}
+{{- range site.RegularPages.Related . -}}
+  {{- if and (eq .Section "posts") (not (partial "func/unreviewed.html" .)) -}}
+    {{- $shared := 0 -}}
+    {{- range partial "func/tags.html" . -}}
+      {{- if in $tags (lower .) -}}{{- $shared = add $shared 1 -}}{{- end -}}
+    {{- end -}}
+    {{- $sameDesk := cond (eq (partial "func/desk.html" .) $desk) 1 0 -}}
+    {{- $found = $found | append (dict "page" . "key" (printf "%03d %d" $shared $sameDesk)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- range first 3 (sort $found "key" "desc") -}}
+  {{- $out = $out | append .page -}}
+{{- end -}}
+{{- return $out -}}

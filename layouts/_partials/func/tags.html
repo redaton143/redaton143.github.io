@@ -1,0 +1,7 @@
+{{- /* The tags of an article as a list. Tags written as plain text count as one
+       tag: looping over text would stop the whole build. */ -}}
+{{- $tags := slice -}}
+{{- with .Params.tags -}}
+  {{- $tags = cond (reflect.IsSlice .) . (slice (printf "%v" .)) -}}
+{{- end -}}
+{{- return $tags -}}
