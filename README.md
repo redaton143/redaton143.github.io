@@ -29,7 +29,7 @@ article is held back, as with `needs_review: true`. `layout` is ignored.
 title: "Headline"
 date: 2026-12-24T09:30:00Z     # with a time, so same-day stories sort properly
 description: "One or two sentences, used as the deck line."
-tags: ["Tag"]                  # page metadata only, there are no tag pages
+tags: ["Tag"]                  # one shared tag links two articles under "More on this story"
 importance: 9                  # position on the front page
 needs_review: false            # only this exact value publishes the article
 section: middle-east           # middle-east | north-africa | world (default)
