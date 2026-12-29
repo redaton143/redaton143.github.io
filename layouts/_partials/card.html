@@ -20,7 +20,7 @@
     {{- with $page.Description }}
     <p class="card__deck">{{ . }}</p>
     {{- end }}
-    <p class="card__date">{{ partial "date.html" $page }}</p>
+    <p class="card__date">{{ partial "date.html" (dict "page" $page "card" true) }}</p>
   </div>
   {{- with $image }}
   {{ partial "figure.html" (dict "image" . "ratio" $.ratio "sizes" $.sizes "eager" $.eager) }}
