@@ -46,7 +46,7 @@ defaultContentLanguageInSubdir = true
 # "More on this story", under each article. A story needs at least one tag in
 # common to pass the threshold; the rest only affects the order.
 # Hugo's own "section" is the folder ("posts"), the same for every article. The
-# news section (middle-east...) is weighed in layouts/_partials/func/related.html.
+# news section (world, tech...) is weighed in layouts/_partials/func/related.html.
 [related]
   threshold = 80
   includeNewer = true
@@ -64,9 +64,9 @@ defaultContentLanguageInSubdir = true
 
 [params]
   # Values allowed in a post's `section`. Anything else counts as defaultDesk.
-  desks = ["middle-east", "north-africa", "world", "tech", "sport", "finance"]
+  desks = ["world", "tech", "finance", "sport"]
   defaultDesk = "world"
-  nav = ["middle-east", "north-africa", "world", "tech", "sport", "finance", "the-record", "how-we-work"]
+  nav = ["world", "tech", "finance", "sport", "the-record"]
   footerNav = ["archive", "how-we-work", "corrections", "contact"]
   # The front page ranks posts from today and this many days before it (UTC).
   frontPageDays = 3

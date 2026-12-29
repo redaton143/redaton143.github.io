@@ -1,3 +1,4 @@
 ---
-title: Tech et IA
+title: Technologie
+description: Technologie et intelligence artificielle
 ---

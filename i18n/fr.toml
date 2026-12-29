@@ -1,11 +1,9 @@
 # PROVISIONAL TRANSLATION, to be replaced by the final texts.
 # Section and page names. The key is the page's folder or file name.
-middle-east = "Moyen-Orient"
-north-africa = "Afrique du Nord"
 world = "Monde"
-tech = "Tech et IA"
-sport = "Sport"
+tech = "Technologie"
 finance = "Finance"
+sport = "Sport"
 the-record = "Documents officiels"
 archive = "Archives"
 how-we-work = "Notre méthode"

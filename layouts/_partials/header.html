@@ -30,7 +30,7 @@
       {{- range site.Params.nav }}
       {{- $key := . }}
       {{- with site.GetPage (printf "/%s" .) }}
-      <li><a href="{{ .RelPermalink }}"{{ if eq . $here }} aria-current="page"{{ end }}>{{ T $key }}</a></li>
+      <li{{ if not (in site.Params.desks $key) }} class="bar__apart"{{ end }}><a href="{{ .RelPermalink }}"{{ if eq . $here }} aria-current="page"{{ end }}>{{ T $key }}</a></li>
       {{- end }}
       {{- end }}
     </ul>
