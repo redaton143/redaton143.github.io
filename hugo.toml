@@ -63,9 +63,10 @@ defaultContentLanguageInSubdir = true
     pattern = "2006-01"
 
 [params]
-  # Values allowed in a post's `section`. Anything else counts as the last one.
-  desks = ["middle-east", "north-africa", "world"]
-  nav = ["middle-east", "north-africa", "world", "the-record", "how-we-work"]
+  # Values allowed in a post's `section`. Anything else counts as defaultDesk.
+  desks = ["middle-east", "north-africa", "world", "tech", "sport", "finance"]
+  defaultDesk = "world"
+  nav = ["middle-east", "north-africa", "world", "tech", "sport", "finance", "the-record", "how-we-work"]
   footerNav = ["archive", "how-we-work", "corrections", "contact"]
   # The front page ranks posts from today and this many days before it (UTC).
   frontPageDays = 3

@@ -1,2 +1,16 @@
-<time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format "2 January 2006" .Date }}</time>
+{{- /* Date and time of an article, in UTC.
+       page  the article
+       card  true = also give the date with a short month, which the CSS shows
+             instead on narrow cards
+       A date written without a time reads as midnight: no time is shown then. */ -}}
+{{- $date := .page.Date.UTC -}}
+{{- $full := time.Format "2 January 2006" $date -}}
+{{- $short := $full -}}
+{{- if and .card (time.Format "Jan" $date) -}}{{- /* Hugo has none in Arabic */ -}}
+  {{- $short = time.Format "2 Jan 2006" $date -}}
+{{- end -}}
+<time class="date" datetime="{{ $date.Format "2006-01-02T15:04:05Z07:00" }}">
+  {{- if eq $short $full }}{{ $full }}{{ else }}<span class="date__full">{{ $full }}</span><span class="date__short">{{ $short }}</span>{{ end }}
+  {{- if ne ($date.Format "15:04:05") "00:00:00" }}{{ T "comma" }}{{ $date.Format "15:04" }} UTC{{ end -}}
+</time>
 {{- /**/ -}}

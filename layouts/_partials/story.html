@@ -14,7 +14,7 @@
     <p class="story__deck">{{ . }}</p>
     {{- end }}
     <div class="story__meta">
-      {{ partial "date.html" . }}
+      {{ partial "date.html" (dict "page" .) }}
       {{- $others := slice }}
       {{- range partial "func/translations.html" . }}
         {{- if and .same (ne .language.Name $page.Language.Name) }}{{ $others = $others | append . }}{{ end }}

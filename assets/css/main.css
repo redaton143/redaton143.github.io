@@ -237,24 +237,27 @@ html:not(.js) .bar::before { background: var(--bg); }
 .bar__inner {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
+  column-gap: 1.5rem;
   align-items: center;
 }
 .bar__name {
+  justify-self: start;
   visibility: hidden;             /* also out of the tab order */
   font: 700 1.5rem/1 var(--font-mast);
   opacity: 0;
 }
 .bar.is-slim .bar__name { visibility: visible; opacity: 1; }
 
-.bar__links {
+.bar__links {                     /* a line of text, so that it wraps evenly */
+  --between: 1.2rem;
   grid-column: 2;
-  display: flex;
-  justify-content: center;
-  gap: clamp(1rem, 2.6vw, 2.2rem);
-  font-size: 1.3rem;
-  white-space: nowrap;
+  margin-inline: calc(var(--between) / -2);
+  font-size: 1.2rem;
+  text-align: center;
+  text-wrap: balance;
 }
 .bar__links:lang(ar) { font-size: 1.05rem; }
+.bar__links li { display: inline-block; margin-inline: calc(var(--between) / 2); white-space: nowrap; }
 .bar__links a { display: block; padding-block: .45rem; text-decoration: none; }
 .bar__links a:hover, .bar__links a[aria-current] {
   text-decoration: underline;
@@ -304,6 +307,13 @@ html:not(.js) .bar::before { background: var(--bg); }
 
 .card__deck { margin-block-start: .4rem; }
 .card__date { margin-block-start: .4rem; font-size: .88rem; color: var(--muted); }
+
+.date { white-space: nowrap; unicode-bidi: isolate; }
+.date__short { display: none; }
+@media (min-width: 700px) and (max-width: 799.98px) {   /* three narrow columns */
+  :is(.card--brief, .card--column, .card--record) .date__full { display: none; }
+  :is(.card--brief, .card--column, .card--record) .date__short { display: inline; }
+}
 
 .figure { margin-block-start: .8rem; }
 .figure img { background: var(--shade); }
@@ -595,13 +605,14 @@ html.is-reading { overflow: hidden; scrollbar-gutter: stable; }
 .foot__links:lang(ar) { font-size: 1rem; }
 .foot__links a { display: block; padding-block: .3rem; text-underline-offset: .2em; }
 
-/* No room for the small name beside the links, which slide sideways when they
-   do not fit either. */
-@media (max-width: 959.98px) {
-  .bar__inner { display: block; padding-inline: 0; }
+/* No room for the small name beside the links, which take two lines when one is
+   not enough. */
+@media (max-width: 1179.98px) {
+  html { scroll-padding-block-start: 6rem; }
+  .bar__inner { display: block; }
   .bar__name { display: none; }
-  .bar__links { justify-content: safe center; padding-inline: clamp(18px, 4vw, 40px); overflow-x: auto; scrollbar-width: none; }
-  .bar__links a:focus-visible { outline-offset: -3px; }
+  .bar__links { padding-block: .2rem; }
+  .bar__links a { padding-block: .25rem; }
 }
 
 /* ---------- One column on small screens ---------- */
@@ -614,8 +625,26 @@ html.is-reading { overflow: hidden; scrollbar-gutter: stable; }
   .mast__name { grid-column: 1 / -1; grid-row: 1; }
   .ear, .ear:last-child { max-inline-size: none; justify-self: stretch; font-size: .82rem; }
 
-  .bar__links { gap: 1.1rem; font-size: 1.1rem; }
+  /* One line that slides sideways and fades out at both edges. */
+  .bar__inner { padding-inline: 0; }
+  .bar__links {
+    --edge: clamp(18px, 4vw, 40px);
+    display: flex;
+    justify-content: safe center;
+    gap: 1.1rem;
+    margin-inline: 0;
+    padding: 0 var(--edge);
+    overflow-x: auto;
+    scroll-padding-inline: var(--edge);
+    scrollbar-width: none;
+    font-size: 1.1rem;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--edge), #000 calc(100% - var(--edge)), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 var(--edge), #000 calc(100% - var(--edge)), transparent);
+  }
   .bar__links:lang(ar) { font-size: .98rem; }
+  .bar__links li { margin-inline: 0; }
+  .bar__links a { padding-block: .45rem; }
+  .bar__links a:focus-visible { outline-offset: -3px; }
 
   .also { margin-block-start: 1.4rem; padding-block-start: 1.2rem; border-block-start: var(--rule); }
 }

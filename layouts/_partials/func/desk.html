@@ -1,7 +1,6 @@
-{{- /* The news section of a post: one of params.desks, else the last ("world"). */ -}}
-{{- $desks := site.Params.desks -}}
+{{- /* The news section of a post: one of params.desks, else params.defaultDesk. */ -}}
 {{- $desk := lower (printf "%v" (.Params.section | default "")) -}}
-{{- if not (in $desks $desk) -}}
-  {{- $desk = index (last 1 $desks) 0 -}}
+{{- if not (in site.Params.desks $desk) -}}
+  {{- $desk = site.Params.defaultDesk -}}
 {{- end -}}
 {{- return $desk -}}
