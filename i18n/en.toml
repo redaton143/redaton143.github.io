@@ -1,10 +1,8 @@
 # Section and page names. The key is the page's folder or file name.
-middle-east = "Middle East"
-north-africa = "North Africa"
 world = "World"
-tech = "Tech & AI"
-sport = "Sport"
+tech = "Technology"
 finance = "Finance"
+sport = "Sport"
 the-record = "The Record"
 archive = "Archive"
 how-we-work = "How we work"

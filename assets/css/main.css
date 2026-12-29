@@ -248,16 +248,24 @@ html:not(.js) .bar::before { background: var(--bg); }
 }
 .bar.is-slim .bar__name { visibility: visible; opacity: 1; }
 
-.bar__links {                     /* a line of text, so that it wraps evenly */
-  --between: 1.2rem;
+.bar__links {
   grid-column: 2;
-  margin-inline: calc(var(--between) / -2);
-  font-size: 1.2rem;
-  text-align: center;
-  text-wrap: balance;
+  display: flex;
+  justify-content: center;
+  gap: clamp(1rem, 2.6vw, 2.2rem);
+  font-size: 1.3rem;
+  white-space: nowrap;
 }
 .bar__links:lang(ar) { font-size: 1.05rem; }
-.bar__links li { display: inline-block; margin-inline: calc(var(--between) / 2); white-space: nowrap; }
+/* The Record is not a section: a rule sets it apart. */
+.bar__apart { display: flex; align-items: baseline; gap: inherit; color: var(--red); }
+.bar__apart::before {             /* from just below the letters to just above */
+  content: "";
+  position: relative;
+  inset-block-start: .22em;
+  block-size: .95em;
+  border-inline-start: 1px solid;
+}
 .bar__links a { display: block; padding-block: .45rem; text-decoration: none; }
 .bar__links a:hover, .bar__links a[aria-current] {
   text-decoration: underline;
@@ -435,13 +443,9 @@ figcaption:lang(ar) { line-height: 1.7; }
 /* ---------- Section pages, The Record, archive ---------- */
 
 .listing { padding-block: 1.6rem 2.5rem; }
-.listing__title {
-  margin-block-end: 1.4rem;
-  padding-block-end: .8rem;
-  border-block-end: var(--rule);
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 900;
-}
+.listing__head { margin-block-end: 1.4rem; padding-block-end: .8rem; border-block-end: var(--rule); }
+.listing__title { font-size: clamp(2rem, 5vw, 3rem); font-weight: 900; }
+.listing__deck { margin-block-start: .3rem; font-size: 1.15rem; color: var(--muted); }
 .rows { max-inline-size: 48rem; }
 .card--row { padding-block: 1rem; border-block-end: var(--rule); }
 .card--row:first-child { padding-block-start: 0; }
@@ -605,14 +609,22 @@ html.is-reading { overflow: hidden; scrollbar-gutter: stable; }
 .foot__links:lang(ar) { font-size: 1rem; }
 .foot__links a { display: block; padding-block: .3rem; text-underline-offset: .2em; }
 
-/* No room for the small name beside the links, which take two lines when one is
-   not enough. */
-@media (max-width: 1179.98px) {
-  html { scroll-padding-block-start: 6rem; }
-  .bar__inner { display: block; }
+/* No room for the small name beside the links. When they do not fit either,
+   they slide sideways and fade out at both edges. */
+@media (max-width: 959.98px) {
+  .bar__inner { display: block; padding-inline: 0; }
   .bar__name { display: none; }
-  .bar__links { padding-block: .2rem; }
-  .bar__links a { padding-block: .25rem; }
+  .bar__links {
+    --edge: clamp(18px, 4vw, 40px);
+    justify-content: safe center;
+    padding-inline: var(--edge);
+    overflow-x: auto;
+    scroll-padding-inline: var(--edge);
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--edge), #000 calc(100% - var(--edge)), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 var(--edge), #000 calc(100% - var(--edge)), transparent);
+  }
+  .bar__links a:focus-visible { outline-offset: -3px; }
 }
 
 /* ---------- One column on small screens ---------- */
@@ -625,26 +637,10 @@ html.is-reading { overflow: hidden; scrollbar-gutter: stable; }
   .mast__name { grid-column: 1 / -1; grid-row: 1; }
   .ear, .ear:last-child { max-inline-size: none; justify-self: stretch; font-size: .82rem; }
 
-  /* One line that slides sideways and fades out at both edges. */
-  .bar__inner { padding-inline: 0; }
-  .bar__links {
-    --edge: clamp(18px, 4vw, 40px);
-    display: flex;
-    justify-content: safe center;
-    gap: 1.1rem;
-    margin-inline: 0;
-    padding: 0 var(--edge);
-    overflow-x: auto;
-    scroll-padding-inline: var(--edge);
-    scrollbar-width: none;
-    font-size: 1.1rem;
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--edge), #000 calc(100% - var(--edge)), transparent);
-    mask-image: linear-gradient(to right, transparent, #000 var(--edge), #000 calc(100% - var(--edge)), transparent);
-  }
-  .bar__links:lang(ar) { font-size: .98rem; }
-  .bar__links li { margin-inline: 0; }
-  .bar__links a { padding-block: .45rem; }
-  .bar__links a:focus-visible { outline-offset: -3px; }
+  /* The gaps share what the labels leave free: one row from 360px in English
+     and Arabic. French is longer and slides. */
+  .bar__links { gap: clamp(.45rem, (100vw - 324px) / 5, 1.1rem); font-size: 1rem; letter-spacing: .03em; }
+  .bar__links:lang(ar) { font-size: .95rem; }
 
   .also { margin-block-start: 1.4rem; padding-block-start: 1.2rem; border-block-start: var(--rule); }
 }

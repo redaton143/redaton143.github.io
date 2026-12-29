@@ -32,7 +32,7 @@ description: "One or two sentences, used as the deck line."
 tags: ["Tag"]                  # one shared tag links two articles under "More on this story"
 importance: 9                  # position on the front page
 needs_review: false            # only this exact value publishes the article
-section: middle-east           # middle-east | north-africa | world (default) | tech | sport | finance
+section: world                 # world | tech | finance | sport; anything else shows under World
 basis: media                   # media | primary (official source: shown in The Record)
 translationKey: some-key       # the same in each language version
 sources:

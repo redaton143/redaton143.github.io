@@ -2,7 +2,12 @@
 {{- $pager := partial "func/pager.html" . -}}
 {{- $isDesk := in site.Params.desks .Section -}}
 <div class="sheet listing">
-  <h1 class="listing__title">{{ T .Section }}</h1>
+  <header class="listing__head">
+    <h1 class="listing__title">{{ T .Section }}</h1>
+    {{- with .Description }}
+    <p class="listing__deck">{{ . }}</p>
+    {{- end }}
+  </header>
   {{- with $pager.Pages }}
   <div class="{{ if $isDesk }}columns columns--grid{{ else }}rows{{ end }}">
     {{- range . }}
