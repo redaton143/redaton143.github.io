@@ -70,6 +70,10 @@ defaultContentLanguageInSubdir = true
   footerNav = ["archive", "how-we-work", "corrections", "contact"]
   # The front page ranks posts from today and this many days before it (UTC).
   frontPageDays = 3
+  # A post loses one point of importance each time this many hours pass.
+  frontPageDecayHours = 12
+  # The top story comes from the last hours, or is the newest post.
+  frontPageBannerHours = 24
   # When that window holds fewer than 7 posts, complete the page with the most
   # recent older ones, ranked below. false = leave the places empty.
   frontPageFill = true

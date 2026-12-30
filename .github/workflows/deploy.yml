@@ -7,10 +7,10 @@ on:
     branches: [main]
   pull_request:          # build only, to catch errors before merging
   schedule:
-    # The masthead date and the days ranked on the front page are counted at
-    # build time: build again when the day changes (UTC). GitHub often starts
-    # this an hour or more late.
-    - cron: "5 0 * * *"
+    # The front page ranks stories by their age, and the masthead has the date,
+    # both as of the build: build again every 3 hours (UTC). GitHub often starts
+    # these runs late.
+    - cron: "10 */3 * * *"
   workflow_dispatch:
 
 permissions:
