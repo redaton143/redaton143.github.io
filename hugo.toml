@@ -1,6 +1,6 @@
 # The only host-specific value in the site. Moving host: change this line and
 # replace .github/workflows/deploy.yml.
-baseURL = "https://redaton143.github.io/"
+baseURL = "https://www.pressparency.com/"
 
 title = "Pressparency"
 timeZone = "UTC"
