@@ -1,26 +1,43 @@
 {{- /* The seven front-page posts, most prominent first.
-       Window: today and the frontPageDays days before it, ranked by importance
-       then date. Older posts only complete the page: newest day first, then
-       importance. A post without importance ranks below those that have one. */ -}}
+       Score: importance - (age in hours / frontPageDecayHours). The age runs up
+       to the build. A post without importance ranks below those that have one,
+       and of two equal scores the newer post comes first.
+       1. The banner: the best score of the last frontPageBannerHours, or the
+          newest post when there is none.
+       2. Then today's posts and those of the frontPageDays days before, by score.
+       3. Older posts only complete the page: newest day first, then importance. */ -}}
 {{- $size := 7 -}}
-{{- $since := now.UTC.AddDate 0 0 (sub 0 site.Params.frontPageDays) | time.Format "2006-01-02" -}}
-{{- $recent := slice -}}
+{{- $now := now.UTC -}}
+{{- $since := $now.AddDate 0 0 (sub 0 site.Params.frontPageDays) | time.Format "2006-01-02" -}}
+{{- $posts := partialCached "func/posts.html" site site.Language.Name -}}
+{{- $all := slice -}}
 {{- $older := slice -}}
-{{- range partialCached "func/posts.html" site site.Language.Name -}}
+{{- range $posts -}}
+  {{- $importance := float (.Params.importance | default 0) -}}
+  {{- $hours := div (sub $now.Unix .Date.Unix) 3600.0 -}}
+  {{- $score := sub $importance (div $hours (float site.Params.frontPageDecayHours)) -}}
   {{- $day := .Date.UTC.Format "2006-01-02" -}}
-  {{- $rank := printf "%06.2f" (float (.Params.importance | default 0)) -}}
-  {{- if ge $day $since -}}
-    {{- $recent = $recent | append (dict "page" . "key" (printf "%s %012d" $rank .Date.Unix)) -}}
-  {{- else -}}
-    {{- $older = $older | append (dict "page" . "key" (printf "%s %s %012d" $day $rank .Date.Unix)) -}}
+  {{- /* Rounded: a tie must not be decided by the last binary digit. */ -}}
+  {{- $all = $all | append (dict "page" . "hours" $hours "day" $day "score" (math.Round (mul $score 10000)) "rated" (cond (ne .Params.importance nil) 1 0)) -}}
+  {{- if lt $day $since -}}
+    {{- $older = $older | append (dict "page" . "key" (printf "%s %06.2f %012d" $day $importance .Date.Unix)) -}}
   {{- end -}}
 {{- end -}}
-{{- $all := sort $recent "key" "desc" -}}
-{{- if site.Params.frontPageFill -}}
-  {{- $all = $all | append (sort $older "key" "desc") -}}
-{{- end -}}
+{{- /* The list starts newest first, and sort keeps the order of equals. */ -}}
+{{- $all = sort (sort $all "score" "desc") "rated" "desc" -}}
 {{- $out := slice -}}
-{{- range first $size $all -}}
-  {{- $out = $out | append .page -}}
+{{- range $all -}}
+  {{- if and (not $out) (le .hours site.Params.frontPageBannerHours) -}}{{- $out = $out | append .page -}}{{- end -}}
 {{- end -}}
-{{- return $out -}}
+{{- if not $out -}}{{- $out = first 1 $posts -}}{{- end -}}
+{{- $rest := slice -}}
+{{- range $all -}}
+  {{- if ge .day $since -}}{{- $rest = $rest | append .page -}}{{- end -}}
+{{- end -}}
+{{- if site.Params.frontPageFill -}}
+  {{- range sort $older "key" "desc" -}}{{- $rest = $rest | append .page -}}{{- end -}}
+{{- end -}}
+{{- range $rest -}}
+  {{- if not (in $out .) -}}{{- $out = $out | append . -}}{{- end -}}
+{{- end -}}
+{{- return (first $size $out) -}}

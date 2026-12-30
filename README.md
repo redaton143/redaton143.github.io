@@ -30,7 +30,7 @@ title: "Headline"
 date: 2026-12-24T09:30:00Z     # with a time: it is shown (in UTC) and sorts same-day stories
 description: "One or two sentences, used as the deck line."
 tags: ["Tag"]                  # one shared tag links two articles under "More on this story"
-importance: 9                  # position on the front page
+importance: 9                  # position on the front page, loses 1 point every 12 hours
 needs_review: false            # only this exact value publishes the article
 section: world                 # world | tech | finance | sport; anything else shows under World
 basis: media                   # media | primary (official source: shown in The Record)
