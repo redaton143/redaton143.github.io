@@ -2,7 +2,7 @@
 {{- $home := site.Home.RelPermalink -}}
 <header class="mast sheet">
   <div class="strip">
-    <time class="strip__date" datetime="{{ now.UTC.Format "2006-01-02" }}">{{ time.Format "2 January 2006" now.UTC }}</time>
+    <time class="strip__date" datetime="{{ now.UTC.Format "2006-01-02" }}" data-today="{{ site.Language.Locale }}">{{ time.Format "2 January 2006" now.UTC }}</time>
     <nav aria-label="{{ T "nav-language" }}">
       <ul class="langs">
         {{- range partial "func/translations.html" . }}
