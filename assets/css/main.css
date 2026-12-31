@@ -392,7 +392,7 @@ figcaption:lang(ar) { line-height: 1.7; }
 .more a { text-underline-offset: .2em; }
 
 @media (min-width: 700px) {
-  .front__second { display: grid; grid-template-columns: 3fr 2fr; }
+  .front__second { display: grid; grid-template-columns: var(--narrow, 1.5fr) 1fr; }   /* func/columns.html */
   .front__second--alone { display: block; }
   .front__second > .card--lead { padding-inline-end: var(--gap); }
   .front__second--alone > .card--lead { padding-inline-end: 0; }
@@ -419,7 +419,7 @@ figcaption:lang(ar) { line-height: 1.7; }
 }
 
 @media (min-width: 960px) {
-  .front__second { grid-template-columns: 2fr 1fr; }
+  .front__second { grid-template-columns: var(--wide, 2fr) 1fr; }
   .card--lead .card__deck { font-size: 1.3rem; line-height: 1.6; }
   .card--lead .card__deck:lang(ar) { font-size: 1.4rem; line-height: 1.95; }
 }

@@ -1,0 +1,15 @@
+{{- /* Widths of the lead column next to "Also today" (1fr), so that both end at
+       about the same height. Long headlines on one side need more room there.
+       Context: lead, the lead story, and also, the stories beside it. Returns
+       wide (iPad landscape and up) and narrow (iPad portrait). The numbers were
+       fitted to measured pages in the three languages. Set them again when the
+       type sizes of these cards change. */ -}}
+{{- $title := strings.RuneCount .lead.Title -}}
+{{- $text := strings.RuneCount (partial "func/excerpt.html" .lead) -}}
+{{- $also := 0 -}}
+{{- range .also -}}{{- $also = add $also (strings.RuneCount .Title) -}}{{- end -}}
+{{- $wide := add 0.7 (mul 0.002 (add (mul 4 $title) $text)) (mul -0.004 $also) -}}
+{{- $narrow := add 1 (mul 0.00175 (add (mul 3 $title) $text)) (mul -0.005 $also) -}}
+{{- $wide = math.Max 1.2 (math.Min 2.2 $wide) -}}
+{{- $narrow = math.Max 1.1 (math.Min 2 $narrow) -}}
+{{- return dict "wide" (printf "%.2f" $wide) "narrow" (printf "%.2f" $narrow) -}}
