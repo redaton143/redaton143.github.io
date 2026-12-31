@@ -47,8 +47,9 @@ image:
   licence: "CC BY 4.0"
 ```
 
-The `sources` list opens from the "Sources (N)" button under the headline, so the text should
-not end with a list of its own. Use short names (`Reuters`, not the title of its feed).
+The `sources` list opens from the "Sources (N)" button under the headline. A list of sources at
+the end of the text is left out of the page when the button already has all its links; it stays
+when it names anything else. `data/source-names.toml` holds the short name of each site.
 
 The second story on the front page shows the opening of its text, 60 to 80 words, in place of
 the description. An article without an image leaves no space for one.

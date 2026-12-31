@@ -1,0 +1,22 @@
+{{- /* The short name of a source. Context: name and url, either may be empty.
+       First data/source-names.toml, then the name from the article (of "Name –
+       motto" the shorter part), then the site. Never a whole address. */ -}}
+{{- $name := .name -}}
+{{- if findRE `^https?://` $name 1 -}}{{- $name = "" -}}{{- end -}}
+{{- $host := "" -}}
+{{- with .url | default .name -}}
+  {{- $parsed := try (urls.Parse .) -}}
+  {{- if not $parsed.Err -}}{{- $host = strings.TrimPrefix "www." (lower $parsed.Value.Host) -}}{{- end -}}
+{{- end -}}
+{{- $short := "" -}}
+{{- $parts := split $host "." -}}
+{{- range $i, $_ := $parts -}}
+  {{- with index hugo.Data "source-names" (delimit (after $i $parts) ".") -}}{{- $short = $short | default . -}}{{- end -}}
+{{- end -}}
+{{- if and (not $short) $name -}}
+  {{- range split (replaceRE ` [–|-] ` "\n" $name) "\n" -}}
+    {{- $part := strings.TrimSpace . -}}
+    {{- if and $part (or (not $short) (lt (strings.RuneCount $part) (strings.RuneCount $short))) -}}{{- $short = $part -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (or $short $host) -}}

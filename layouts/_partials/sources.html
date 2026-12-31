@@ -9,15 +9,9 @@
     {{- $text := printf "%v" . -}}
     {{- $source = cond (strings.HasPrefix $text "http") (dict "url" $text) (dict "name" $text) -}}
   {{- end -}}
-  {{- $name := strings.TrimSpace (printf "%v" ($source.name | default "")) -}}
   {{- $url := $source.url | default "" -}}
-  {{- /* Never show an address: without a proper name, show the site. */ -}}
-  {{- if or (not $name) (findRE `^https?://` $name 1) -}}
-    {{- $parsed := try (urls.Parse ($url | default $name)) -}}
-    {{- $name = "" -}}
-    {{- if not $parsed.Err -}}{{- $name = strings.TrimPrefix "www." $parsed.Value.Host -}}{{- end -}}
-    {{- if and (not $name) $url -}}{{- $name = T "sources" -}}{{- end -}}
-  {{- end -}}
+  {{- $name := partial "func/source-name.html" (dict "name" (strings.TrimSpace (printf "%v" ($source.name | default ""))) "url" $url) -}}
+  {{- if and (not $name) $url -}}{{- $name = T "sources" -}}{{- end -}}
   {{- if $name -}}{{- $rows = $rows | append (dict "name" $name "url" $url "type" $source.type) -}}{{- end -}}
 {{- end -}}
 {{- with $rows -}}
