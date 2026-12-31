@@ -7,7 +7,7 @@ importance: 5
 section: world
 basis: media
 translationKey: "2026-12-30-netanyahu-yet-to-leave-state-housing-as-eisenkot-stays-in-a"
-sources: [{"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-en-isra%C3%ABl-benyamin-netanyahu-refuse-de-quitter-la-r%C3%A9sidence-du-premier-ministre-%C3%A0-j%C3%A9rusalem", "type": "media"}]
+sources: [{"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-en-isra%C3%ABl-benyamin-netanyahu-refuse-de-quitter-la-r%C3%A9sidence-du-premier-ministre-%C3%A0-j%C3%A9rusalem", "type": "media"}]
 needs_review: false
 ---
 
@@ -40,7 +40,3 @@ RFI concluded that the transfer of power is "approaching a test of strength." Fo
 The two sides give different explanations. Netanyahu's camp points to security requirements, while the Israeli reports cited by RFI suggest a reluctance to leave.
 
 The January 10 deadline, which Netanyahu had reportedly accepted, is the next marker to watch.
-
-**Sources**
-
-- RFI, report by Jerusalem correspondent Michel Paul: https://www.rfi.fr/fr/moyen-orient/20261230-en-isra%C3%ABl-benyamin-netanyahu-refuse-de-quitter-la-r%C3%A9sidence-du-premier-ministre-%C3%A0-j%C3%A9rusalem

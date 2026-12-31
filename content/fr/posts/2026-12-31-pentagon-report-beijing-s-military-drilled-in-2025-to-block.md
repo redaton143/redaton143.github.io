@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: primary
 translationKey: "2026-12-31-pentagon-report-beijing-s-military-drilled-in-2025-to-block"
-sources: [{"name": "US Top News and Analysis", "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html", "type": "media"}]
+sources: [{"name": "CNBC", "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html", "type": "media"}]
 needs_review: false
 fact_check: passed
 ---
@@ -51,6 +51,3 @@ Trump et Xi se sont rencontrés quatre fois en 2026, la dernière fois le 15 dé
 Un responsable américain a déclaré à CNBC que la politique n'avait pas changé et que Washington s'opposait à toute modification unilatérale du statu quo.
 
 Un projet de programme d'armement de 14 milliards de dollars pour Taïwan attendait encore sa notification officielle au Congrès à la mi-décembre. Trump l'a qualifié de « monnaie d'échange ».
-
-**Sources**
-- https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html

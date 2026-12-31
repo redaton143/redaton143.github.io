@@ -7,7 +7,7 @@ importance: 5
 section: sport
 basis: media
 translationKey: "2026-12-30-rulli-makes-debut-clean-sheet-as-man-city-draw-0-0-at-everto"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss", "type": "media"}, {"name": "SkySports | News", "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss", "type": "media"}, {"name": "Sky Sports", "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617", "type": "media"}]
 needs_review: false
 ---
 
@@ -46,7 +46,3 @@ Charalampos Kostoulas levelled before half-time, flicking in a Pascal Gross free
 Leeds beat Hull 5-0 to move into the Champions League places. Dominic Calvert-Lewin scored a fifth-minute penalty, his 11th league goal of the season.
 
 James Justin and Nico Elvedi added goals before half-time. Substitute Anton Stach scored twice in the last 10 minutes. The result ended Hull's unbeaten start at home, which had lasted nine games.
-
-## Sources
-- https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss
-- https://www.skysports.com/football/everton-vs-manchester-city/report/559617

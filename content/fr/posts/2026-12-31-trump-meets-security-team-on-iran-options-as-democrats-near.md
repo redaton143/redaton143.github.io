@@ -7,7 +7,7 @@ importance: 8
 section: world
 basis: media
 translationKey: "2026-12-31-trump-meets-security-team-on-iran-options-as-democrats-near"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say", "type": "media"}]
 needs_review: false
 fact_check: passed
 ---
@@ -51,7 +51,3 @@ Les démocrates ont critiqué le recours à la force contre l'Iran et Cuba sans 
 Hakeem Jeffries, qui devrait être élu président de la Chambre des représentants, a promis un vote la semaine prochaine pour restreindre toute nouvelle action militaire. Les médias américains indiquent que le vote pourrait avoir lieu dès mardi. « La Chambre peut et va agir pour mettre fin à cet aventurisme militaire imprudent et coûteux », a-t-il déclaré.
 
 Une loi contraignante pourrait néanmoins se heurter à un veto présidentiel, dont le dépassement nécessiterait un soutien républicain substantiel.
-
-**Sources**
-- https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports
-- https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say (Reuters)

@@ -7,7 +7,7 @@ importance: 8
 section: world
 basis: media
 translationKey: "2026-12-28-trump-says-us-struck-havana-port-sites-over-cuban-drone-prog"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss", "type": "media"}, {"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss", "type": "media"}, {"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%8a%d8%b4%d8%b9%d9%84-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d9%85%d8%b9-%d9%83%d9%88%d8%a8%d8%a7-%d9%88%d8%a7%d9%86%d9%81-1862697.html", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss", "type": "media"}, {"name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss", "type": "media"}, {"name": "Hespress", "url": "https://www.hespress.com/%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%8a%d8%b4%d8%b9%d9%84-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d9%85%d8%b9-%d9%83%d9%88%d8%a8%d8%a7-%d9%88%d8%a7%d9%86%d9%81-1862697.html", "type": "media"}]
 needs_review: false
 ---
 

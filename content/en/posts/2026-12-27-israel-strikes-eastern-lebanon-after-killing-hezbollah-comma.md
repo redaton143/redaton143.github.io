@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-27-israel-strikes-eastern-lebanon-after-killing-hezbollah-comma"
-sources: [{"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est", "type": "media"}, {"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%b4%d8%b1%d9%82-%d9%84%d8%a8%d9%86%d8%a7%d9%86-1862264.html", "type": "media"}]
+sources: [{"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est", "type": "media"}, {"name": "Hespress", "url": "https://www.hespress.com/%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%b4%d8%b1%d9%82-%d9%84%d8%a8%d9%86%d8%a7%d9%86-1862264.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ The blockade was lifted on Sunday morning. RFI also reported that Hezbollah anno
 RFI's Beirut correspondent, Paul Khalifeh, wrote that the dead commander was the third Hezbollah military chief killed by Israel since October 2023. He said the operation highlights the group's continuing difficulty in protecting its leaders.
 
 In his analysis, Israel's ability to identify and locate a figure whose name is usually kept secret raises questions about the extent of security failures inside the organization. He said this was despite efforts to reorganize and replace its leadership.
-
-**Sources**
-- RFI: https://www.rfi.fr/fr/moyen-orient/20261227-direct-liban-isra%C3%ABl-reprend-ses-frappes-et-ordonne-l-%C3%A9vacuation-d-un-secteur-de-l-est
-- Hespress: https://www.hespress.com/%d8%ba%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a5%d8%b3%d8%b1%d8%a7%d8%a6%d9%8a%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-%d8%b4%d8%b1%d9%82-%d9%84%d8%a8%d9%86%d8%a7%d9%86-1862264.html

@@ -7,7 +7,7 @@ importance: 6
 section: world
 basis: primary
 translationKey: "2026-12-29-syrian-court-sentences-ex-military-police-head-to-death-for"
-sources: [{"name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss", "type": "media"}]
+sources: [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss", "type": "media"}]
 needs_review: false
 ---
 
@@ -40,6 +40,3 @@ Lors d'entretiens avec la BBC, des prisonniers politiques libérés à cette pé
 ## La chute d'Assad et sa condamnation
 
 Assad a fui Damas pour Moscou avec sa famille après la chute de son gouvernement. En août, un tribunal syrien l'a condamné à mort par contumace, le déclarant coupable de crimes de guerre et de crimes contre l'humanité commis pendant la guerre civile.
-
-## Sources
-- BBC News: https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss

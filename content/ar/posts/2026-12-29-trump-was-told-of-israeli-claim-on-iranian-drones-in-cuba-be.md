@@ -42,7 +42,3 @@ needs_review: false
 وردًا على سؤال يوم الاثنين عن الدولة التي تساعد كوبا، قال ترامب: "هذا ليس من شأنكم". وأحال البيت الأبيض رويترز إلى تصريحاته في ذلك المؤتمر الصحفي، فيما امتنعت وكالة المخابرات المركزية عن التعليق.
 
 ولم ترد الحكومتان الإسرائيلية والكوبية ولا بعثة إيران لدى الأمم المتحدة على طلبات التعليق.
-
-**المصادر**
-- https://www.al-monitor.com/originals/2026/12/exclusive-trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat
-- https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone

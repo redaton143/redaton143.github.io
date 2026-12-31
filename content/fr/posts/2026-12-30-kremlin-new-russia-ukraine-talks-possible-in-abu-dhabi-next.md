@@ -39,7 +39,3 @@ Cuba est de longue date un point de friction entre Moscou et Washington, depuis 
 ## Ce qui reste incertain
 
 Les reportages n'indiquent aucune date pour la réunion proposée à Abou Dhabi, et ne précisent pas si l'Ukraine a accepté d'y participer. La description de l'appel par M. Ouchakov reflète la version du Kremlin, et les sources fournies ne contiennent pas de compte rendu détaillé de Washington ou de Kiev.
-
-## Sources
-
-- Al-Monitor / Reuters: https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says

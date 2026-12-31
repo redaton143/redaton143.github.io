@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-27-israeli-strikes-kill-at-least-11-in-gaza-including-a-child"
-sources: [{"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official", "type": "media"}]
 needs_review: false
 ---
 
@@ -42,7 +42,3 @@ Le même décompte porte le bilan pendant le cessez-le-feu à au moins 1 793 mor
 La ligne jaune marque le territoire tenu par les troupes israéliennes, qui couvre près des deux tiers de Gaza. L'AFP a rapporté que la zone contrôlée est passée de 53 % à plus de 60 % depuis le début de la trêve. La plupart des habitants de Gaza vivent dans la zone restante, sous contrôle du Hamas.
 
 L'armée israélienne affirme que sept de ses soldats et un civil israélien ont été tués depuis le début du cessez-le-feu.
-
-**Sources**
-- https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence
-- https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official

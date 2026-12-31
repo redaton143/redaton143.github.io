@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-29-iran-boosts-arms-and-cash-to-iraqi-militia-as-baghdad-seeks"
-sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure", "type": "media"}, {"name": "www.aljazeera.com", "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control", "type": "media"}]
+sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure", "type": "media"}, {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ needs_review: false
 قال وزير الخارجية الإيراني عباس عراقجي يوم الثلاثاء إن هناك "سوء تفاهم" بين طهران وبغداد بشأن نزع سلاح الجماعات الحليفة، بحسب ما نقلته وسائل الإعلام الرسمية الإيرانية. وحث الأطراف العراقية على حل خلافاتها عبر الحوار، وعرض مساعدة إيران. ولم تتناول تصريحاته، كما نُقلت، الادعاءات المتعلقة بالأسلحة والتمويل.
 
 وزار وفد برئاسة رئيس منظمة بدر هادي العامري إيران خلال عطلة نهاية الأسبوع. ووصفت وزارة الخارجية الإيرانية المحادثات بأنها بنّاءة.
-
-## المصادر
-- https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure
-- https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control

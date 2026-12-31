@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-27-israeli-minister-to-meet-pm-after-violent-pro-netanyahu-prot"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent", "type": "media"}, {"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent", "type": "media"}, {"name": "France 24", "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting", "type": "media"}]
 needs_review: false
 ---
 
@@ -48,7 +48,3 @@ needs_review: false
 وقال نتنياهو يوم الخميس: «نحن لا نهتف "الموت للعرب"»، وهو هتاف سُمع في الاحتجاجات منذ أن أدت الحكومة اليمين في 10 ديسمبر بدعم خارجي من أحزاب بقيادة عربية.
 
 ورفض آيزنكوت الادعاءات بأن حكومته تمنع الناس من الوصول إلى الاحتجاج أو تفرض رقابة على وسائل التواصل الاجتماعي. وقالت الشرطة إنها ستسمح للناس بالاحتجاج، لكنها لن تتسامح مع العنف أو الاعتداء على عناصرها.
-
-**المصادر**
-- https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent
-- https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting (اقتصرت الصفحة على عنوان فيديو ولم تتضمن أي تقارير إضافية)

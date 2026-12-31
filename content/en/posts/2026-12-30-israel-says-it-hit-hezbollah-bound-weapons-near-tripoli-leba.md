@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: media
 translationKey: "2026-12-30-israel-says-it-hit-hezbollah-bound-weapons-near-tripoli-leba"
-sources: [{"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended", "type": "media"}]
+sources: [{"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,8 +34,3 @@ Reuters called the attack a rare one on predominantly Sunni Muslim northern Leba
 The strike comes days after Israel killed Hezbollah's top military commander, identified by RFI as Bilal Abou Issa, in a strike near Beirut. RFI reported that Israel has stepped up military action in Lebanon since Gadi Eisenkot became prime minister on December 10.
 
 Reuters said Syrian and Lebanese security officials had previously told it that Hezbollah still keeps some arms-smuggling routes open from Syria. This is the case even after the fall of Syrian president Bashar al-Assad in December 2024.
-
-**Sources**
-- https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah
-- https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah
-- https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended

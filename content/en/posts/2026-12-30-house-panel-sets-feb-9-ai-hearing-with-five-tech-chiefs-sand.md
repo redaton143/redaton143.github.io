@@ -7,7 +7,7 @@ importance: 5
 section: tech
 basis: media
 translationKey: "2026-12-30-house-panel-sets-feb-9-ai-hearing-with-five-tech-chiefs-sand"
-sources: [{"name": "US Top News and Analysis", "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html", "type": "media"}]
+sources: [{"name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,6 +34,3 @@ Sanders warned in the letter that, if left unchecked, the advanced AI systems th
 ## What is not yet known
 
 The source material does not include responses from the companies or the executives. It also does not say what specific legislation Democrats will propose after the hearings.
-
-**Sources**
-- CNBC: https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html

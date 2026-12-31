@@ -7,7 +7,7 @@ importance: 5
 section: sport
 basis: media
 translationKey: "2026-12-30-rulli-makes-debut-clean-sheet-as-man-city-draw-0-0-at-everto"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss", "type": "media"}, {"name": "SkySports | News", "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss", "type": "media"}, {"name": "Sky Sports", "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617", "type": "media"}]
 needs_review: false
 ---
 
@@ -46,7 +46,3 @@ Charalampos Kostoulas a égalisé avant la mi-temps en déviant au fond des file
 Leeds a battu Hull 5-0 et accède aux places de Ligue des champions. Dominic Calvert-Lewin a transformé un penalty dès la cinquième minute, son 11e but de la saison en championnat.
 
 James Justin et Nico Elvedi ont ajouté des buts avant la mi-temps. Le remplaçant Anton Stach a inscrit un doublé dans les 10 dernières minutes. Ce résultat a mis fin à la série d'invincibilité de Hull à domicile en début de saison, qui durait depuis neuf matchs.
-
-## Sources
-- https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss
-- https://www.skysports.com/football/everton-vs-manchester-city/report/559617

@@ -7,7 +7,7 @@ importance: 5
 section: sport
 basis: media
 translationKey: "2026-12-30-rulli-makes-debut-clean-sheet-as-man-city-draw-0-0-at-everto"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss", "type": "media"}, {"name": "SkySports | News", "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss", "type": "media"}, {"name": "Sky Sports", "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617", "type": "media"}]
 needs_review: false
 ---
 
@@ -46,7 +46,3 @@ needs_review: false
 وفاز ليدز على هال 5-0 ليصعد إلى مراكز دوري أبطال أوروبا. وسجل دومينيك كالفرت-لوين ركلة جزاء في الدقيقة الخامسة، وهو هدفه الحادي عشر في الدوري هذا الموسم.
 
 وأضاف جيمس جاستن ونيكو إلفيدي هدفين قبل الاستراحة. وسجل البديل أنطون شتاخ هدفين في آخر 10 دقائق. وأنهت النتيجة بداية هال المتواصلة دون هزيمة على أرضه، والتي استمرت تسع مباريات.
-
-## المصادر
-- https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss
-- https://www.skysports.com/football/everton-vs-manchester-city/report/559617

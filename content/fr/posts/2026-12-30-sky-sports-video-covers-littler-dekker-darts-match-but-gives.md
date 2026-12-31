@@ -7,7 +7,7 @@ importance: 5
 section: sport
 basis: media
 translationKey: "2026-12-30-sky-sports-video-covers-littler-dekker-darts-match-but-gives"
-sources: [{"name": "SkySports | News", "url": "https://www.skysports.com/watch/video/13628554/luke-littler-vs-cor-dekker-world-darts-championship-highlights", "type": "media"}]
+sources: [{"name": "Sky Sports", "url": "https://www.skysports.com/watch/video/13628554/luke-littler-vs-cor-dekker-world-darts-championship-highlights", "type": "media"}]
 needs_review: false
 ---
 
@@ -16,6 +16,3 @@ Sky Sports a publié une vidéo des temps forts d'un match des championnats du m
 La page n'indique pas qui a remporté le match ni quel en était le score. Elle ne précise pas non plus à quel tour le match a été disputé ni comment il s'est déroulé.
 
 Elle ne contient aucun commentaire de l'un ou l'autre des joueurs. Son seul autre texte est une note recommandant le navigateur Chrome pour un lecteur vidéo plus accessible.
-
-**Sources**
-- Sky Sports, « Luke Littler vs Cor Dekker - World Darts Championship highlights » : https://www.skysports.com/watch/video/13628554/luke-littler-vs-cor-dekker-world-darts-championship-highlights

@@ -7,7 +7,7 @@ importance: 8
 section: world
 basis: media
 translationKey: "2026-12-31-trump-meets-security-team-on-iran-options-as-democrats-near"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say", "type": "media"}]
 needs_review: false
 fact_check: passed
 ---
@@ -51,7 +51,3 @@ Democrats have criticised the use of force against Iran and Cuba without their i
 Hakeem Jeffries, expected to be elected House speaker, has promised a vote next week to restrict further military action. U.S. media say the vote could come as early as Tuesday. "The House can and will take action to stop the reckless and costly military adventurism," he said.
 
 Binding legislation could still face a presidential veto, which would take substantial Republican support to override.
-
-**Sources**
-- https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports
-- https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say (Reuters)

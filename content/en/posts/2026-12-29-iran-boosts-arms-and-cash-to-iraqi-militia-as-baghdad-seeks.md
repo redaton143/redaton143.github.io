@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-29-iran-boosts-arms-and-cash-to-iraqi-militia-as-baghdad-seeks"
-sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure", "type": "media"}, {"name": "www.aljazeera.com", "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control", "type": "media"}]
+sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure", "type": "media"}, {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ Iraq's state news agency said this month, citing the Counter-Terrorism Service, 
 Iranian Foreign Minister Abbas Araghchi said on Tuesday there had been "misunderstandings" between Tehran and Baghdad over disarming allied groups, Iranian state media reported. He urged Iraqi parties to resolve their differences through dialogue and offered Iran's help. The remarks, as reported, did not address the claims about weapons and funding.
 
 A delegation led by Badr Organisation chief Hadi al-Amiri visited Iran over the weekend. Iran's foreign ministry described the talks as constructive.
-
-## Sources
-- https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure
-- https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control

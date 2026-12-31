@@ -37,8 +37,3 @@ L'Iran a répété à plusieurs reprises qu'il ne lèverait pas les restrictions
 Reuters rapporte que le président Donald Trump a déclaré avoir l'intention de décider des prochaines étapes de la guerre dans la nouvelle année. La semaine dernière, après avoir rencontré le Premier ministre israélien, Trump a également affirmé que les États-Unis n'avaient pas de projet immédiat de nouvelle action militaire contre l'Iran, selon le rapport.
 
 On ignore si Téhéran donnera suite à l'offre, compte tenu des conditions préalables qu'il a énoncées pour tout retour aux négociations. Les sources ne précisent pas comment l'Iran a reçu le message ni si d'autres contacts ont eu lieu.
-
-## Sources
-
-- Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/us-asked-iran-direct-talks-says-senior-iranian-official
-- Al-Monitor (Reuters, par Parisa Hafezi et Tim Reid): https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official

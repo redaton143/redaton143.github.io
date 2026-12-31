@@ -7,7 +7,7 @@ importance: 7
 section: middle-east
 basis: media
 translationKey: "2026-12-27-saudi-led-coalition-says-houthi-missile-hit-jeddah-power-tra"
-sources: [{"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia", "type": "media"}, {"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d9%8a%d9%87%d8%a7%d8%ac%d9%85%d9%88%d9%86-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ac%d8%af%d8%a9-1862411.html", "type": "media"}]
+sources: [{"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia", "type": "media"}, {"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d9%8a%d9%87%d8%a7%d8%ac%d9%85%d9%88%d9%86-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ac%d8%af%d8%a9-1862411.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,7 +34,3 @@ Le récit de la frappe repose donc sur les déclarations de la coalition, qui é
 L'article de Hespress était suivi de commentaires de lecteurs, qui relèvent de l'opinion et non de l'information. Certains internautes ont affirmé que les Houthis répondaient à des frappes de la coalition contre des sites civils au Yémen. D'autres se sont interrogés sur la façon dont le groupe pouvait cibler avec une telle précision des sites en Arabie saoudite et ont suggéré une implication de l'Iran.
 
 Aucune de ces affirmations n'est étayée par des preuves dans les sources, et aucun des deux médias ne les avance.
-
-**Sources**
-- Blog en direct de Middle East Eye : https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia
-- Hespress : https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d9%8a%d9%87%d8%a7%d8%ac%d9%85%d9%88%d9%86-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ac%d8%af%d8%a9-1862411.html

@@ -7,7 +7,7 @@ importance: 5
 section: finance
 basis: primary
 translationKey: "2026-12-30-morocco-sets-new-refund-scheme-for-soft-wheat-imports-throug"
-sources: [{"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%85%d8%af%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d8%b3%d8%aa%d9%8a%d8%b1%d8%a7%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d9%84%d9%8a%d9%86-1864087.html", "type": "media"}]
+sources: [{"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%85%d8%af%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d8%b3%d8%aa%d9%8a%d8%b1%d8%a7%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d9%84%d9%8a%d9%86-1864087.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -36,6 +36,3 @@ If the difference between the two lowest-priced origins does not exceed 30 dirha
 Morocco resumed imports of soft wheat for milling in mid-September, after a suspension it had imposed to ensure the marketing of the most recent harvest, Hespress said.
 
 Over the past three months, the flat-rate grant ranged between 35.78 and 46.77 dirhams per quintal imported, according to the same report.
-
-Sources:
-- Hespress: https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%85%d8%af%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d8%b3%d8%aa%d9%8a%d8%b1%d8%a7%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d9%84%d9%8a%d9%86-1864087.html

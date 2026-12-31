@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: media
 translationKey: "2026-12-28-cuba-cuts-ties-with-us-after-air-strike-un-chief-condemns-at"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss", "type": "media"}, {"name": "HESPRESS English – Morocco News", "url": "https://en.hespress.com/151889-us-strikes-on-cuba-a-violation-of-international-law-un-chief.html", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss", "type": "media"}, {"name": "Hespress", "url": "https://en.hespress.com/151889-us-strikes-on-cuba-a-violation-of-international-law-un-chief.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -32,7 +32,3 @@ Les deux comptes rendus diffèrent légèrement dans leur formulation. Al Jazeer
 La suspension des vols de renvoi de migrants est la seule mesure concrète, outre la rupture diplomatique, que mentionnent les reportages. Ils ne donnent aucune information sur la durée prévue de cette suspension ni sur le nombre de personnes qu'elle pourrait concerner.
 
 Cet article s'appuie sur un bref résumé vidéo et un court texte de type dépêche. Des détails supplémentaires, notamment toute réponse américaine, n'étaient pas disponibles dans les sources.
-
-## Sources
-- Al Jazeera, « 'Treacherous attack': Cuba severs diplomatic ties with US », 28 déc. 2026 : https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss
-- Hespress, « US strikes on Cuba a violation of international law: UN chief » : https://en.hespress.com/151889-us-strikes-on-cuba-a-violation-of-international-law-un-chief.html

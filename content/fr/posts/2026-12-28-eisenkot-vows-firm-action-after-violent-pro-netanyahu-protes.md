@@ -7,7 +7,7 @@ importance: 7
 section: middle-east
 basis: media
 translationKey: "2026-12-28-eisenkot-vows-firm-action-after-violent-pro-netanyahu-protes"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,6 +44,3 @@ Les manifestations depuis la prestation de serment du gouvernement, le 10 décem
 ## Contexte politique
 
 Eisenkot dirige une coalition fragile qui s'est appuyée sur les voix de partis à direction arabe pour obtenir la confiance. Certains Israéliens, selon le Guardian, y voient des échos de 1995, avant l'assassinat d'Yitzhak Rabin.
-
-## Sources
-- The Guardian: https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent

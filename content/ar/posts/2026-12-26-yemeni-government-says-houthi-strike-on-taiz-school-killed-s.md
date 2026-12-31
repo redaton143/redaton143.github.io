@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-26-yemeni-government-says-houthi-strike-on-taiz-school-killed-s"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ needs_review: false
 وقال الحوثيون إنهم استهدفوا محطتي كهرباء في العاصمة السعودية. وحذّروا من مزيد من التصعيد حتى توقف السعودية هجماتها وحصارها لموانئهم.
 
 ووصفت "الغارديان" التصعيد بأنه واحد من عدة تداعيات للحرب بين الولايات المتحدة وإيران، التي تعرضت خلالها دول الخليج وبنيتها التحتية النفطية للقصف.
-
-## المصادر
-- https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz
-- https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces

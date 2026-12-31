@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: primary
 translationKey: "2026-12-31-guterres-praises-unifil-as-lebanon-mission-s-mandate-ends-th"
-sources: [{"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires", "type": "media"}]
 needs_review: false
 fact_check: passed
 ---
@@ -38,7 +38,3 @@ Guterres also repeated his appeal for "a full cessation of hostilities and the w
 He additionally urged "the disarmament of all armed groups." France 24 and AFP noted that the pro-Iranian movement Hezbollah continues to carry out operations against Israel from Lebanese territory.
 
 The sources do not include a response from Hezbollah, Israel, or the Lebanese government to Guterres' statement. The statements on the mission's record and on the wider conflict are those of the UN secretary-general and have not been independently verified in the sources reviewed.
-
-## Sources
-
-- France 24 (with AFP): https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires

@@ -7,7 +7,7 @@ importance: 4
 section: middle-east
 basis: media
 translationKey: "2026-12-29-british-couple-jailed-in-iran-appeal-for-help-in-letter-from"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss", "type": "media"}, {"name": "أخبار ومستجدات الشرق الأوسط ودول الخليج - فرانس24", "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261228-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B2%D9%88%D8%AC%D8%A7%D9%86-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7%D9%86-%D8%B3%D8%AC%D9%86-%D8%A5%D9%8A%D9%81%D9%8A%D9%86-%D8%AA%D9%87%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%B3%D8%B3-%D9%86%D8%AF%D8%A7%D8%A1-%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D8%A7%D8%AC", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss", "type": "media"}, {"name": "France 24", "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261228-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%B2%D9%88%D8%AC%D8%A7%D9%86-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7%D9%86-%D8%B3%D8%AC%D9%86-%D8%A5%D9%8A%D9%81%D9%8A%D9%86-%D8%AA%D9%87%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%B3%D8%B3-%D9%86%D8%AF%D8%A7%D8%A1-%D8%AF%D9%88%D9%84%D9%8A-%D8%A7%D9%84%D8%A5%D9%81%D8%B1%D8%A7%D8%AC", "type": "media"}]
 needs_review: false
 ---
 

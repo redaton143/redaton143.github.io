@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-26-israeli-strikes-kill-at-least-nine-in-gaza-sources-differ-on"
-sources: [{"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-including-child-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-including-child-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed", "type": "media"}]
 needs_review: false
 ---
 
@@ -46,8 +46,3 @@ Reuters a rapporté que le président américain Donald Trump a déclaré cette 
 Le Hamas a déclaré que le conseil adoptait la position d'Israël. Israël et le Hamas s'accusent mutuellement de violations du cessez-le-feu.
 
 Les agences humanitaires affirment que les restrictions sur l'aide ne se sont pas assouplies et que les pénuries de nourriture et de médicaments persistent, a rapporté Reuters.
-
-**Sources**
-- https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence
-- https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-including-child-gaza-civil-defence
-- https://www.al-monitor.com/originals/2026/12/israeli-strikes-gaza-kill-nine-including-child-hamas-says-official-killed

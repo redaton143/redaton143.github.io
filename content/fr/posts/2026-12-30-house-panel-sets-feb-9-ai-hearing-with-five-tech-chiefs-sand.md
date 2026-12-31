@@ -7,7 +7,7 @@ importance: 5
 section: tech
 basis: media
 translationKey: "2026-12-30-house-panel-sets-feb-9-ai-hearing-with-five-tech-chiefs-sand"
-sources: [{"name": "US Top News and Analysis", "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html", "type": "media"}]
+sources: [{"name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,6 +34,3 @@ Dans sa lettre, Sanders a averti que, faute de contrôle, les systèmes d'IA ava
 ## Ce que l'on ne sait pas encore
 
 Les documents sources ne contiennent pas de réponses des entreprises ou des dirigeants. Ils n'indiquent pas non plus quelle législation précise les démocrates proposeront après les auditions.
-
-**Sources**
-- CNBC : https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html

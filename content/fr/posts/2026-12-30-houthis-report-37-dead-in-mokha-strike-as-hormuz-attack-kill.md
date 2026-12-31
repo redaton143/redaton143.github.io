@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: media
 translationKey: "2026-12-30-houthis-report-37-dead-in-mokha-strike-as-hormuz-attack-kill"
-sources: [{"name": "أخبار ومستجدات الشرق الأوسط ودول الخليج - فرانس24", "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261229-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-37-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%A7%D9%84%D9%85%D8%AE%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86", "type": "media"}, {"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261229-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-37-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%A7%D9%84%D9%85%D8%AE%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86", "type": "media"}, {"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ La médiation du Qatar et du Pakistan reste dans l'impasse, a indiqué RFI. Le P
 À Cincinnati, le conseiller israélien à la sécurité nationale, Nitzan Alon, devait rencontrer le vice-président JD Vance pour discuter des prochaines étapes concernant l'Iran, a rapporté Axios.
 
 En Irak, le Premier ministre Ali al-Zaidi a ordonné l'intégration de la 12e brigade du mouvement Nujaba aux Unités de mobilisation populaire officielles. Bagdad cherche à placer les armes sous le contrôle de l'État d'ici une échéance fixée au 30 juin 2027.
-
-**Sources**
-- https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261229-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-37-%D9%82%D8%AA%D9%8A%D9%84%D8%A7-%D8%A7%D9%84%D9%85%D8%AE%D8%A7-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%85%D8%B6%D9%8A%D9%82-%D9%87%D8%B1%D9%85%D8%B2-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86
-- https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats

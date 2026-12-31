@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: primary
 translationKey: "2026-12-29-un-security-council-to-meet-dec-29-on-us-strikes-on-cuba"
-sources: [{"name": "HESPRESS English – Morocco News", "url": "https://en.hespress.com/151922-un-security-council-to-hold-emergency-meeting-on-cuba.html", "type": "media"}]
+sources: [{"name": "Hespress", "url": "https://en.hespress.com/151922-un-security-council-to-hold-emergency-meeting-on-cuba.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,6 +34,3 @@ The source also does not say what Russia and China intend to seek from the Counc
 This article relies on a single short report, which in turn relies on a statement from the Russian mission. It therefore reflects the account of one party to the diplomatic dispute rather than a range of perspectives.
 
 Further reporting would be needed to establish the facts of the strikes and the positions of the governments involved.
-
-**Sources**
-- Hespress, "UN Security Council to hold emergency meeting on Cuba": https://en.hespress.com/151922-un-security-council-to-hold-emergency-meeting-on-cuba.html

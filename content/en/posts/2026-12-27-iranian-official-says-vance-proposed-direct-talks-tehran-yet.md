@@ -37,8 +37,3 @@ Iran has repeatedly said it will neither lift restrictions on the strait nor res
 Reuters reported that President Donald Trump has said he intends to decide on the next steps in the war in the new year. Last week, after meeting Israel's prime minister, Trump also said the United States had no immediate plans for further military action against Iran, according to the report.
 
 It is unclear whether Tehran will take up the offer, given its stated preconditions for any return to negotiations. The sources do not say how Iran received the message or whether any further contact has taken place.
-
-## Sources
-
-- Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/us-asked-iran-direct-talks-says-senior-iranian-official
-- Al-Monitor (Reuters, by Parisa Hafezi and Tim Reid): https://www.al-monitor.com/originals/2026/12/us-asked-iran-direct-talks-says-senior-iranian-official

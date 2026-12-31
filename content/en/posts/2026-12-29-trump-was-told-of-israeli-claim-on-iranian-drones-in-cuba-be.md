@@ -42,7 +42,3 @@ One source told Reuters that after the January 2026 raid in Caracas that capture
 Asked on Monday which country was helping Cuba, Trump said, "It's none of your business." The White House pointed Reuters to his remarks at that press conference, and the CIA declined to comment.
 
 The Israeli and Cuban governments and Iran's UN delegation did not respond to requests for comment.
-
-**Sources**
-- https://www.al-monitor.com/originals/2026/12/exclusive-trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat
-- https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone

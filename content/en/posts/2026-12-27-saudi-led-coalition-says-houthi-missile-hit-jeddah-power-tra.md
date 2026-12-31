@@ -7,7 +7,7 @@ importance: 7
 section: middle-east
 basis: media
 translationKey: "2026-12-27-saudi-led-coalition-says-houthi-missile-hit-jeddah-power-tra"
-sources: [{"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia", "type": "media"}, {"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d9%8a%d9%87%d8%a7%d8%ac%d9%85%d9%88%d9%86-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ac%d8%af%d8%a9-1862411.html", "type": "media"}]
+sources: [{"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia", "type": "media"}, {"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d9%8a%d9%87%d8%a7%d8%ac%d9%85%d9%88%d9%86-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ac%d8%af%d8%a9-1862411.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,7 +34,3 @@ The account of the strike therefore rests on the coalition's statements, which c
 Hespress's article was followed by reader comments, which are opinion and not reporting. Some commenters said the Houthis were retaliating for coalition strikes on civilian sites in Yemen. Others questioned how the group could target sites in Saudi Arabia so precisely and suggested Iranian involvement.
 
 None of these claims is backed by evidence in the sources, and neither news outlet makes them.
-
-**Sources**
-- Middle East Eye live blog: https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia
-- Hespress: https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d9%8a%d9%87%d8%a7%d8%ac%d9%85%d9%88%d9%86-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ac%d8%af%d8%a9-1862411.html

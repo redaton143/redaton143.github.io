@@ -7,7 +7,7 @@ importance: 5
 section: tech
 basis: media
 translationKey: "2026-12-30-house-panel-sets-feb-9-ai-hearing-with-five-tech-chiefs-sand"
-sources: [{"name": "US Top News and Analysis", "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html", "type": "media"}]
+sources: [{"name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,6 +34,3 @@ needs_review: false
 ## ما لا يزال غير معروف
 
 لا تتضمن المادة المصدرية أي ردود من الشركات أو المسؤولين التنفيذيين. كما أنها لا تحدد التشريعات التي سيقترحها الديمقراطيون بعد جلسات الاستماع.
-
-**المصادر**
-- CNBC: https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html

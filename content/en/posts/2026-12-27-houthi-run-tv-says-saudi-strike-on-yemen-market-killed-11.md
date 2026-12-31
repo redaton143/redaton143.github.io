@@ -38,7 +38,3 @@ Reuters published the report on December 27. It was carried by Al-Monitor and, i
 Reuters credited reporting to Yasmine Ghania and Muhammad Al Gebaly, with editing by Joe Bavier.
 
 *Editor's note: The available sources contain only a few verified details, so this article is shorter than the requested length rather than padded with unsupported claims.*
-
-**Sources**
-- https://www.al-monitor.com/originals/2026/12/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports
-- https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports

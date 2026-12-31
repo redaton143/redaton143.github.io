@@ -7,7 +7,7 @@ importance: 7
 section: tech
 basis: media
 translationKey: "2026-12-29-alphabet-reports-gemini-code-taken-in-breach-of-a-cloud-test"
-sources: [{"name": "US Top News and Analysis", "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html", "type": "media"}, {"name": "News from Google", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/", "type": "media"}]
+sources: [{"name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html", "type": "media"}, {"name": "News from Google", "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/", "type": "media"}]
 needs_review: false
 ---
 
@@ -40,7 +40,3 @@ Dans une affaire distincte, CNBC a rapporté qu'Anthropic a déclaré mardi qu'e
 ## Réaction des marchés
 
 Les actions d'Alphabet ont reculé d'environ 1,6 % mardi, a rapporté CNBC. Les actions des sociétés de cybersécurité CrowdStrike et Palo Alto Networks ont progressé d'environ 2 %.
-
-**Sources**
-- https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html
-- https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/

@@ -7,7 +7,7 @@ importance: 6
 section: world
 basis: primary
 translationKey: "2026-12-30-cardinal-lopez-romero-steps-down-as-rabat-archbishop-vatican"
-sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/cardinal-accused-sexually-assaulting-women-steps-down-archbishop", "type": "media"}, {"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a3%d8%b3%d8%a7%d9%82%d9%81%d8%a9-%d8%a7%d9%84-1864099.html", "type": "media"}]
+sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/cardinal-accused-sexually-assaulting-women-steps-down-archbishop", "type": "media"}, {"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a3%d8%b3%d8%a7%d9%82%d9%81%d8%a9-%d8%a7%d9%84-1864099.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ After Pope Francis died, some Vatican watchers viewed him as a possible successo
 The resignation comes as the Catholic Church continues to face the fallout from decades of clerical abuse scandals. Francis pledged zero tolerance and established a Vatican child protection commission, which began issuing annual reports in 2024.
 
 Its latest report, released earlier this month, sharply criticised the Church's treatment of survivors, who described "manipulation and gaslighting" meant to keep them quiet, according to Al-Monitor. Last month in Peru, Pope Leo spoke of the "pain" caused by clerical abuse and said the Church must make amends to victims.
-
-**Sources**
-- https://www.al-monitor.com/originals/2026/12/cardinal-accused-sexually-assaulting-women-steps-down-archbishop
-- https://www.hespress.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a3%d8%b3%d8%a7%d9%82%d9%81%d8%a9-%d8%a7%d9%84-1864099.html

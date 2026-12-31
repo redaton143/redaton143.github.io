@@ -7,7 +7,7 @@ importance: 5
 section: finance
 basis: primary
 translationKey: "2026-12-30-morocco-sets-new-refund-scheme-for-soft-wheat-imports-throug"
-sources: [{"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%85%d8%af%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d8%b3%d8%aa%d9%8a%d8%b1%d8%a7%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d9%84%d9%8a%d9%86-1864087.html", "type": "media"}]
+sources: [{"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%85%d8%af%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d8%b3%d8%aa%d9%8a%d8%b1%d8%a7%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d9%84%d9%8a%d9%86-1864087.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -36,6 +36,3 @@ needs_review: false
 استأنف المغرب في منتصف شتنبر استيراد القمح اللين المخصص للطحن، بعد تعليق كان قد فرضه لضمان تسويق المحصول الأخير، بحسب هسبريس.
 
 وخلال الأشهر الثلاثة الماضية، تراوحت المنحة الجزافية بين 35.78 و46.77 درهماً للقنطار المستورد، وفق التقرير نفسه.
-
-المصادر:
-- هسبريس: https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%85%d8%af%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d8%b3%d8%aa%d9%8a%d8%b1%d8%a7%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d9%84%d9%8a%d9%86-1864087.html

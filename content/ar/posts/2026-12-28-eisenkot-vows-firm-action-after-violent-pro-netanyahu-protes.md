@@ -7,7 +7,7 @@ importance: 7
 section: middle-east
 basis: media
 translationKey: "2026-12-28-eisenkot-vows-firm-action-after-violent-pro-netanyahu-protes"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,6 +44,3 @@ needs_review: false
 ## السياق السياسي
 
 يقود آيزنكوت ائتلافًا هشًا اعتمد على أصوات أحزاب بقيادة عربية للفوز بتصويت الثقة. ويرى بعض الإسرائيليين، بحسب الغارديان، أصداء لعام 1995، قبل اغتيال يتسحاق رابين.
-
-## المصادر
-- The Guardian: https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent

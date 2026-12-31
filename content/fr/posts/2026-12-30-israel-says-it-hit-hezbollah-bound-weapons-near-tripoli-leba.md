@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: media
 translationKey: "2026-12-30-israel-says-it-hit-hezbollah-bound-weapons-near-tripoli-leba"
-sources: [{"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended", "type": "media"}]
+sources: [{"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,8 +34,3 @@ Reuters a qualifié l'attaque de rare dans le nord du Liban, à majorité musulm
 Cette frappe intervient quelques jours après qu'Israël a tué le plus haut commandant militaire du Hezbollah, identifié par RFI comme étant Bilal Abou Issa, lors d'une frappe près de Beyrouth. RFI a rapporté qu'Israël a intensifié ses actions militaires au Liban depuis que Gadi Eisenkot est devenu Premier ministre le 10 décembre.
 
 Reuters a indiqué que des responsables de la sécurité syriens et libanais lui avaient précédemment déclaré que le Hezbollah maintenait encore ouvertes certaines routes de contrebande d'armes depuis la Syrie. C'est le cas même après la chute du président syrien Bachar al-Assad en décembre 2024.
-
-**Sources**
-- https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah
-- https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah
-- https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended

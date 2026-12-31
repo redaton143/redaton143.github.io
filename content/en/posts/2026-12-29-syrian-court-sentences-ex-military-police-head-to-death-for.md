@@ -7,7 +7,7 @@ importance: 6
 section: world
 basis: primary
 translationKey: "2026-12-29-syrian-court-sentences-ex-military-police-head-to-death-for"
-sources: [{"name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss", "type": "media"}]
+sources: [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss", "type": "media"}]
 needs_review: false
 ---
 
@@ -40,6 +40,3 @@ In interviews with the BBC, political prisoners freed at that time described mis
 ## Assad's fall and sentence
 
 Assad fled Damascus for Moscow with his family after his government fell. In August, a Syrian court sentenced him to death in absentia, convicting him of war crimes and crimes against humanity committed during the civil war.
-
-## Sources
-- BBC News: https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss

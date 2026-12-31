@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-27-israeli-strikes-kill-at-least-11-in-gaza-including-a-child"
-sources: [{"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official", "type": "media"}]
 needs_review: false
 ---
 
@@ -42,7 +42,3 @@ The same count puts the toll during the ceasefire at no fewer than 1,793. The mi
 The yellow line marks the territory held by Israeli troops, which covers nearly two-thirds of Gaza. AFP reported that the controlled area has grown from 53 percent to more than 60 percent since the truce began. Most of Gaza's population lives in the remaining area under Hamas control.
 
 The Israeli military says seven of its soldiers and one Israeli civilian have been killed since the ceasefire began.
-
-**Sources**
-- https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence
-- https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official

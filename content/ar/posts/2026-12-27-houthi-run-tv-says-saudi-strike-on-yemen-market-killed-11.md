@@ -38,7 +38,3 @@ needs_review: false
 ونسبت رويترز إعداد التقرير إلى ياسمين غانية ومحمد الجبالي، وتحرير جو بافييه.
 
 *ملاحظة المحرر: تحتوي المصادر المتاحة على عدد قليل من التفاصيل الموثقة فقط، ولذلك جاء هذا المقال أقصر من الطول المطلوب بدلاً من حشوه بادعاءات غير مدعومة.*
-
-**المصادر**
-- https://www.al-monitor.com/originals/2026/12/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports
-- https://www.middleeasteye.net/live-blog/live-blog-update/eleven-killed-saudi-strike-yemen-houthi-run-tv-reports
