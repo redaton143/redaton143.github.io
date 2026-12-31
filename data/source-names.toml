@@ -1,0 +1,19 @@
+# Names shown behind the "Sources (N)" button, by site. Feeds often call
+# themselves something else ("Section Feed"). A site that is not listed shows
+# the name from the article. Subdomains need no line of their own.
+"aljazeera.com" = "Al Jazeera"
+"aljazeera.net" = "Al Jazeera"
+"al-monitor.com" = "Al-Monitor"
+"bbc.co.uk" = "BBC"
+"bbc.com" = "BBC"
+"blog.google" = "Google"
+"cnbc.com" = "CNBC"
+"france24.com" = "France 24"
+"hespress.com" = "Hespress"
+"lemonde.fr" = "Le Monde"
+"middleeasteye.net" = "Middle East Eye"
+"news.sky.com" = "Sky News"
+"reuters.com" = "Reuters"
+"rfi.fr" = "RFI"
+"skysports.com" = "Sky Sports"
+"theguardian.com" = "The Guardian"

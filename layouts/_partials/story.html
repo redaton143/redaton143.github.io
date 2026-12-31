@@ -33,5 +33,5 @@
   {{- with partial "func/image.html" . }}
   {{ partial "figure.html" (dict "image" . "ratio" "full" "sizes" "(min-width: 900px) 820px, 92vw" "eager" true) }}
   {{- end }}
-  <div class="story__body prose" data-story-body>{{ .Content }}</div>
+  <div class="story__body prose" data-story-body>{{ partial "func/body.html" . }}</div>
 </article>

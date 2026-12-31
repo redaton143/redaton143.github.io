@@ -1,0 +1,7 @@
+{{- /* A web address in a form that can be compared: without the scheme, "www.",
+       the tags that feeds add (at_medium, utm_source ...), a #fragment, a slash
+       at the end and percent-encoding. Any other difference counts. */ -}}
+{{- $url := printf "%v" . | htmlUnescape | replaceRE `#.*$` "" | replaceRE `^https?://(www\.)?` "" -}}
+{{- $url = $url | replaceRE `([?&])(?:(?:at_|utm_)\w+|traffic_source)=[^&]*` "$1" | replaceRE `&{2,}` "&" | replaceRE `\?&` "?" | replaceRE `[?&/]+$` "" -}}
+{{- $plain := try (urls.PathUnescape $url) -}}
+{{- return cond (not $plain.Err) $plain.Value $url -}}
