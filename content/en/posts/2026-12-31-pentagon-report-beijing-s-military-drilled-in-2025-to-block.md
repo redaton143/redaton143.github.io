@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: primary
 translationKey: "2026-12-31-pentagon-report-beijing-s-military-drilled-in-2025-to-block"
-sources: [{"name": "US Top News and Analysis", "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html", "type": "media"}]
+sources: [{"name": "CNBC", "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html", "type": "media"}]
 needs_review: false
 fact_check: passed
 ---
@@ -51,6 +51,3 @@ Trump and Xi met four times in 2026, most recently on Dec. 15 in Florida. China'
 A U.S. official told CNBC that policy was unchanged and that Washington opposed any unilateral change to the status quo.
 
 A proposed $14 billion arms package for Taiwan was still awaiting formal notification to Congress in mid-December. Trump has called it a "bargaining chip."
-
-**Sources**
-- https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html

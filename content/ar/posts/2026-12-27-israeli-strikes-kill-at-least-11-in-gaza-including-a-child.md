@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-27-israeli-strikes-kill-at-least-11-in-gaza-including-a-child"
-sources: [{"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official", "type": "media"}]
 needs_review: false
 ---
 
@@ -42,7 +42,3 @@ needs_review: false
 ويحدد الخط الأصفر المنطقة التي تسيطر عليها القوات الإسرائيلية، وتشمل نحو ثلثي مساحة غزة. وأفادت وكالة فرانس برس بأن المنطقة الخاضعة للسيطرة اتسعت من 53 في المئة إلى أكثر من 60 في المئة منذ بدء الهدنة. ويعيش معظم سكان غزة في المنطقة المتبقية الخاضعة لسيطرة حماس.
 
 ويقول الجيش الإسرائيلي إن سبعة من جنوده ومدنيًا إسرائيليًا واحدًا قُتلوا منذ بدء وقف إطلاق النار.
-
-**المصادر**
-- https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence
-- https://www.al-monitor.com/originals/2026/12/israeli-forces-kill-11-gaza-including-top-hamas-official

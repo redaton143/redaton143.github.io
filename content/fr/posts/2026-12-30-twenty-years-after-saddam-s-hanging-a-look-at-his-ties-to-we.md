@@ -7,7 +7,7 @@ importance: 4
 section: world
 basis: media
 translationKey: "2026-12-30-twenty-years-after-saddam-s-hanging-a-look-at-his-ties-to-we"
-sources: [{"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/20-years-after-saddam-hussein-iraq-still-struggling-to-find-political-and-economic-stability", "type": "media"}, {"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-saddam-hussein-l-ami-des-grandes-puissances-devenu-l-ennemi-%C3%A0-abattre", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/en/20-years-after-saddam-hussein-iraq-still-struggling-to-find-political-and-economic-stability", "type": "media"}, {"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-saddam-hussein-l-ami-des-grandes-puissances-devenu-l-ennemi-%C3%A0-abattre", "type": "media"}]
 needs_review: false
 ---
 
@@ -42,7 +42,3 @@ La guerre, qui a duré huit ans, a fait plus d'un million de morts, selon la rad
 ## Limites des sources disponibles
 
 Le texte de RFI disponible pour cet article s'interrompt au moment où il commence à décrire la détérioration des relations ; il ne couvre donc pas les dernières années de Saddam Hussein, devenu un paria. La page de France 24 fournie ne proposait aucun texte en dehors de son titre.
-
-**Sources**
-- RFI : https://www.rfi.fr/fr/moyen-orient/20261230-irak-saddam-hussein-l-ami-des-grandes-puissances-devenu-l-ennemi-%C3%A0-abattre
-- France 24 : https://www.france24.com/en/20-years-after-saddam-hussein-iraq-still-struggling-to-find-political-and-economic-stability

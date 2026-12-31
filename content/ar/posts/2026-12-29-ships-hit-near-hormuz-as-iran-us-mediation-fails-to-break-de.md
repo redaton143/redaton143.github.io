@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: primary
 translationKey: "2026-12-29-ships-hit-near-hormuz-as-iran-us-mediation-fails-to-break-de"
-sources: [{"name": "أخبار ومستجدات الشرق الأوسط ودول الخليج - فرانس24", "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261229-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87", "type": "media"}, {"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261229-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87", "type": "media"}, {"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats", "type": "media"}]
 needs_review: false
 ---
 

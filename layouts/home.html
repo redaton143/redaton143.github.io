@@ -12,8 +12,10 @@
 
   {{- with index $front 1 }}
   {{- $also := first 2 (after 2 $front) }}
-  <section class="front__second{{ if not $also }} front__second--alone{{ end }}">
-    {{ partial "card.html" (dict "page" . "style" "lead" "rank" 1 "ratio" "3-2" "sizes" "(min-width: 1180px) 720px, (min-width: 700px) 62vw, 92vw" "dwell" true) }}
+  {{- $columns := false }}
+  {{- if and (eq (len $also) 2) (not (partial "func/image.html" .)) }}{{ $columns = partial "func/columns.html" (dict "lead" . "also" $also) }}{{ end }}
+  <section class="front__second{{ if not $also }} front__second--alone{{ end }}"{{ with $columns }} style="--wide: {{ .wide }}fr; --narrow: {{ .narrow }}fr"{{ end }}>
+    {{ partial "card.html" (dict "page" . "style" "lead" "rank" 1 "excerpt" true "ratio" "3-2" "sizes" "(min-width: 1180px) 720px, (min-width: 700px) 62vw, 92vw" "dwell" true) }}
     {{- with $also }}
     <div class="also">
       <h2 class="also__title">{{ T "also-today" }}</h2>

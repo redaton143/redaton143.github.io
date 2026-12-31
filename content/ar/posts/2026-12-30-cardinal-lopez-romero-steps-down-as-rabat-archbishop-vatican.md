@@ -7,7 +7,7 @@ importance: 6
 section: world
 basis: primary
 translationKey: "2026-12-30-cardinal-lopez-romero-steps-down-as-rabat-archbishop-vatican"
-sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/cardinal-accused-sexually-assaulting-women-steps-down-archbishop", "type": "media"}, {"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a3%d8%b3%d8%a7%d9%82%d9%81%d8%a9-%d8%a7%d9%84-1864099.html", "type": "media"}]
+sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/cardinal-accused-sexually-assaulting-women-steps-down-archbishop", "type": "media"}, {"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a3%d8%b3%d8%a7%d9%82%d9%81%d8%a9-%d8%a7%d9%84-1864099.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ needs_review: false
 تأتي الاستقالة فيما تواصل الكنيسة الكاثوليكية مواجهة تداعيات فضائح الاعتداءات التي ارتكبها رجال دين على مدى عقود. وتعهد فرنسيس بعدم التسامح مطلقًا وأسس لجنة في الفاتيكان لحماية الأطفال، بدأت إصدار تقارير سنوية في عام 2024.
 
 وانتقد أحدث تقاريرها، الصادر في وقت سابق من هذا الشهر، بشدة تعامل الكنيسة مع الناجين، الذين وصفوا «التلاعب والتضليل النفسي» بهدف إسكاتهم، بحسب «المونيتور». وفي الشهر الماضي، تحدث البابا ليو في بيرو عن «الألم» الذي سببته اعتداءات رجال الدين، وقال إن على الكنيسة أن تعوّض الضحايا.
-
-**المصادر**
-- https://www.al-monitor.com/originals/2026/12/cardinal-accused-sexually-assaulting-women-steps-down-archbishop
-- https://www.hespress.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a3%d8%b3%d8%a7%d9%82%d9%81%d8%a9-%d8%a7%d9%84-1864099.html

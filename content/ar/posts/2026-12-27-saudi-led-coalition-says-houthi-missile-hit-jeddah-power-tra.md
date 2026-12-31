@@ -7,7 +7,7 @@ importance: 7
 section: middle-east
 basis: media
 translationKey: "2026-12-27-saudi-led-coalition-says-houthi-missile-hit-jeddah-power-tra"
-sources: [{"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia", "type": "media"}, {"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d9%8a%d9%87%d8%a7%d8%ac%d9%85%d9%88%d9%86-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ac%d8%af%d8%a9-1862411.html", "type": "media"}]
+sources: [{"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia", "type": "media"}, {"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d9%8a%d9%87%d8%a7%d8%ac%d9%85%d9%88%d9%86-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ac%d8%af%d8%a9-1862411.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,7 +34,3 @@ needs_review: false
 أعقبت مقال «هسبريس» تعليقات من القراء، وهي آراء وليست تقارير صحفية. وقال بعض المعلقين إن الحوثيين يردّون على ضربات التحالف على مواقع مدنية في اليمن. وتساءل آخرون كيف تمكنت الجماعة من استهداف مواقع في السعودية بهذه الدقة، وألمحوا إلى تورط إيراني.
 
 ولا يوجد دليل في المصادر يدعم أياً من هذه الادعاءات، ولا يتبناها أي من الموقعين الإخباريين.
-
-**المصادر**
-- مدونة «ميدل إيست آي» المباشرة: https://www.middleeasteye.net/live-blog/live-blog-update/houthis-hit-power-station-jeddah-saudi-arabia
-- هسبريس: https://www.hespress.com/%d8%a7%d9%84%d8%ad%d9%88%d8%ab%d9%8a%d9%88%d9%86-%d9%8a%d9%87%d8%a7%d8%ac%d9%85%d9%88%d9%86-%d9%85%d8%ad%d8%b7%d8%a9-%d9%83%d9%87%d8%b1%d8%a8%d8%a7%d8%a1-%d9%81%d9%8a-%d8%ac%d8%af%d8%a9-1862411.html

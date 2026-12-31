@@ -7,7 +7,7 @@ importance: 8
 section: world
 basis: media
 translationKey: "2026-12-27-dr-congo-reports-7-066-ebola-deaths-among-14-001-cases"
-sources: [{"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a5%d9%8a%d8%a8%d9%88%d9%84%d8%a7-%d9%8a%d9%88%d8%af%d9%8a-%d8%a8%d8%ad%d9%8a%d8%a7%d8%a9-7066-%d8%b4%d8%ae%d8%b5%d8%a7-%d8%a8%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d9%88-1862267.html", "type": "media"}, {"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss", "type": "media"}]
+sources: [{"name": "Hespress", "url": "https://www.hespress.com/%d8%a5%d9%8a%d8%a8%d9%88%d9%84%d8%a7-%d9%8a%d9%88%d8%af%d9%8a-%d8%a8%d8%ad%d9%8a%d8%a7%d8%a9-7066-%d8%b4%d8%ae%d8%b5%d8%a7-%d8%a8%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d9%88-1862267.html", "type": "media"}, {"name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss", "type": "media"}]
 needs_review: false
 ---
 
@@ -38,7 +38,3 @@ They also do not say how the outbreak began, what treatments or vaccines are bei
 For now, the available reporting establishes two points. The government says the outbreak has caused more than 7,000 deaths across eight provinces, and Al Jazeera reports that violence against medical facilities has grown since the outbreak was declared in May.
 
 Further official statements or on-the-ground reporting would be needed to explain the causes and consequences of both trends.
-
-**Sources**
-- Hespress (reporting Reuters and government data): https://www.hespress.com/%d8%a5%d9%8a%d8%a8%d9%88%d9%84%d8%a7-%d9%8a%d9%88%d8%af%d9%8a-%d8%a8%d8%ad%d9%8a%d8%a7%d8%a9-7066-%d8%b4%d8%ae%d8%b5%d8%a7-%d8%a8%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d9%88-1862267.html
-- Al Jazeera: https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss

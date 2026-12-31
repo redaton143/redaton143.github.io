@@ -42,7 +42,3 @@ Une source a déclaré à Reuters qu'après le raid de janvier 2026 à Caracas, 
 Interrogé lundi sur le pays qui aidait Cuba, Trump a répondu : « Cela ne vous regarde pas. » La Maison-Blanche a renvoyé Reuters à ses déclarations lors de cette conférence de presse, et la CIA a refusé de commenter.
 
 Les gouvernements israélien et cubain ainsi que la délégation iranienne auprès de l'ONU n'ont pas répondu aux demandes de commentaire.
-
-**Sources**
-- https://www.al-monitor.com/originals/2026/12/exclusive-trump-was-briefed-israeli-intelligence-asserting-cuba-drone-threat
-- https://www.middleeasteye.net/live-blog/live-blog-update/reuters-trump-was-briefed-israeli-intelligence-asserting-cuba-drone

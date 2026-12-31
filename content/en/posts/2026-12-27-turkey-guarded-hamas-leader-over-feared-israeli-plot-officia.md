@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-27-turkey-guarded-hamas-leader-over-feared-israeli-plot-officia"
-sources: [{"name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says", "type": "media"}]
+sources: [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ A Palestinian official familiar with the discussions told the BBC that Hamas rea
 The official said Hamas would hand over its offensive weapons to a Palestinian entity, on condition that they stay in Gaza and are not transferred to Israel. Under the plan, Israel would withdraw from Gaza in stages in return.
 
 The official said a new round of negotiations was expected to begin in Cairo next week.
-
-**Sources**
-- BBC News: https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss
-- Middle East Eye: https://www.middleeasteye.net/news/turkey-shielded-hamas-chief-israeli-plot-netanyahus-final-weeks-report-says

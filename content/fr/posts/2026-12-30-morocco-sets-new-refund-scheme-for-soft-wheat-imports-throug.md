@@ -7,7 +7,7 @@ importance: 5
 section: finance
 basis: primary
 translationKey: "2026-12-30-morocco-sets-new-refund-scheme-for-soft-wheat-imports-throug"
-sources: [{"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%85%d8%af%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d8%b3%d8%aa%d9%8a%d8%b1%d8%a7%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d9%84%d9%8a%d9%86-1864087.html", "type": "media"}]
+sources: [{"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%85%d8%af%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d8%b3%d8%aa%d9%8a%d8%b1%d8%a7%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d9%84%d9%8a%d9%86-1864087.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -36,6 +36,3 @@ Si l'écart entre les deux origines aux prix les plus bas n'excède pas 30 dirha
 Le Maroc a repris à la mi-septembre ses importations de blé tendre destiné à la meunerie, après une suspension qu'il avait imposée afin d'assurer la commercialisation de la dernière récolte, a indiqué Hespress.
 
 Au cours des trois derniers mois, la subvention forfaitaire a oscillé entre 35,78 et 46,77 dirhams par quintal importé, selon le même article.
-
-Sources :
-- Hespress : https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d9%85%d8%af%d8%af-%d8%af%d8%b9%d9%85-%d8%a7%d8%b3%d8%aa%d9%8a%d8%b1%d8%a7%d8%af-%d8%a7%d9%84%d9%82%d9%85%d8%ad-%d8%a7%d9%84%d9%84%d9%8a%d9%86-1864087.html

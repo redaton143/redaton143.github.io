@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: media
 translationKey: "2026-12-30-iraq-reports-progress-on-arms-control-after-talks-with-katai"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/iraq-says-progress-made-prime-ministers-crisis-talks-iran-backed-militia", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/30/iraq-says-progress-made-in-al-zaidis-talks-with-iran-aligned-armed-group?traffic_source=rss", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/iraq-says-progress-made-prime-ministers-crisis-talks-iran-backed-militia", "type": "media"}]
 needs_review: false
 ---
 

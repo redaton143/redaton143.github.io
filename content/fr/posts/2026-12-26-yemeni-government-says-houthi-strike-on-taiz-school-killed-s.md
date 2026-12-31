@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-26-yemeni-government-says-houthi-strike-on-taiz-school-killed-s"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ Le conflit a aussi atteint l'Arabie saoudite. Les autorités saoudiennes ont ind
 Les Houthis ont déclaré avoir frappé deux centrales électriques dans la capitale saoudienne. Ils ont averti d'une nouvelle escalade tant que l'Arabie saoudite ne mettrait pas fin à ses attaques et au blocus de leurs ports.
 
 Le Guardian a décrit cette escalade comme l'un des nombreux débordements de la guerre entre les États-Unis et l'Iran, qui a vu les États du Golfe et leurs infrastructures pétrolières être la cible de tirs.
-
-## Sources
-- https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz
-- https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces

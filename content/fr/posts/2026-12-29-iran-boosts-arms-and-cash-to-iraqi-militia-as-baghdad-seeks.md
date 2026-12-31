@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-29-iran-boosts-arms-and-cash-to-iraqi-militia-as-baghdad-seeks"
-sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure", "type": "media"}, {"name": "www.aljazeera.com", "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control", "type": "media"}]
+sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure", "type": "media"}, {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ L'agence de presse d'État irakienne a indiqué ce mois-ci, citant le Service de
 Le ministre iranien des Affaires étrangères Abbas Araghchi a déclaré mardi qu'il y avait eu des « malentendus » entre Téhéran et Bagdad au sujet du désarmement des groupes alliés, ont rapporté les médias d'État iraniens. Il a exhorté les partis irakiens à résoudre leurs différends par le dialogue et a offert l'aide de l'Iran. Selon les propos rapportés, ceux-ci ne portaient pas sur les affirmations relatives aux armes et au financement.
 
 Une délégation dirigée par le chef de l'Organisation Badr, Hadi al-Amiri, s'est rendue en Iran durant le week-end. Le ministère iranien des Affaires étrangères a qualifié les discussions de constructives.
-
-## Sources
-- https://www.al-monitor.com/originals/2026/12/exclusive-iran-boosts-arms-and-cash-iraqi-militia-ally-facing-government-pressure
-- https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control

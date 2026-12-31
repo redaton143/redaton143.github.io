@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-27-israeli-minister-to-meet-pm-after-violent-pro-netanyahu-prot"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent", "type": "media"}, {"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent", "type": "media"}, {"name": "France 24", "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting", "type": "media"}]
 needs_review: false
 ---
 
@@ -48,7 +48,3 @@ Netanyahou a accusé le gouvernement de coopérer avec des « partisans du terro
 Jeudi, Netanyahou a déclaré : « Nous ne crions pas "mort aux Arabes" », un slogan entendu lors des manifestations depuis la prestation de serment du gouvernement le 10 décembre, avec le soutien extérieur de partis dirigés par des Arabes.
 
 Eisenkot a rejeté les affirmations selon lesquelles son gouvernement empêchait des personnes de se rendre à la manifestation ou censurait les réseaux sociaux. La police a indiqué qu'elle autoriserait les gens à manifester, mais qu'elle ne tolérerait ni violence ni atteinte aux policiers.
-
-**Sources**
-- https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent
-- https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting (la page ne contenait qu'un titre vidéo et aucun reportage supplémentaire)

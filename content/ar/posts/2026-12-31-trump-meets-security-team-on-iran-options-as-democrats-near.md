@@ -7,7 +7,7 @@ importance: 8
 section: world
 basis: media
 translationKey: "2026-12-31-trump-meets-security-team-on-iran-options-as-democrats-near"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say", "type": "media"}]
 needs_review: false
 fact_check: passed
 ---
@@ -51,7 +51,3 @@ fact_check: passed
 ووعد حكيم جيفريز، المتوقع انتخابه رئيسًا لمجلس النواب، بإجراء تصويت الأسبوع المقبل لتقييد أي عمل عسكري إضافي. وتقول وسائل إعلام أمريكية إن التصويت قد يجري في وقت مبكر من يوم الثلاثاء. وقال: "يستطيع مجلس النواب اتخاذ إجراء لوقف المغامرات العسكرية المتهورة والمكلفة، وسيفعل ذلك".
 
 وقد يواجه أي تشريع ملزم حق النقض (الفيتو) الرئاسي، وسيتطلب تجاوزه دعمًا جمهوريًا كبيرًا.
-
-**المصادر**
-- https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports
-- https://www.al-monitor.com/originals/2026/12/trump-aides-meet-iran-next-steps-possibly-cuba-sources-say (رويترز)

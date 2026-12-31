@@ -24,11 +24,11 @@
         {{- range . }} <a href="{{ .page.RelPermalink }}" lang="{{ .language.Name }}" hreflang="{{ .language.Name }}" data-lang>{{ .language.Label }}</a>{{ end -}}
       </span>
       {{- end }}
+      {{- with .Params.sources }}
+      {{ partial "sources.html" . }}
+      {{- end }}
       {{ partial "tools.html" . }}
     </div>
-    {{- with .Params.sources }}
-    {{ partial "sources.html" . }}
-    {{- end }}
   </header>
   {{- with partial "func/image.html" . }}
   {{ partial "figure.html" (dict "image" . "ratio" "full" "sizes" "(min-width: 900px) 820px, 92vw" "eager" true) }}

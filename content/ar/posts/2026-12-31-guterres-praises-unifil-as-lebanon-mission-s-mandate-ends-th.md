@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: primary
 translationKey: "2026-12-31-guterres-praises-unifil-as-lebanon-mission-s-mandate-ends-th"
-sources: [{"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires", "type": "media"}]
 needs_review: false
 fact_check: passed
 ---
@@ -38,7 +38,3 @@ fact_check: passed
 وحثّ كذلك على "نزع سلاح جميع الجماعات المسلحة". وأشارت فرانس 24 ووكالة الصحافة الفرنسية إلى أن حزب الله، الحركة الموالية لإيران، لا يزال ينفذ عمليات ضد إسرائيل من الأراضي اللبنانية.
 
 ولا تتضمن المصادر ردًا من حزب الله أو إسرائيل أو الحكومة اللبنانية على بيان غوتيريش. والتصريحات المتعلقة بسجل البعثة وبالنزاع الأوسع هي تصريحات الأمين العام للأمم المتحدة، ولم يتم التحقق منها بشكل مستقل في المصادر التي جرت مراجعتها.
-
-## المصادر
-
-- فرانس 24 (مع وكالة الصحافة الفرنسية): https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires

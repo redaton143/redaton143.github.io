@@ -1,34 +1,36 @@
-{{- /* Source chips. Context: the `sources` list of a post, each entry with
-       name, url and type (media | official). A name or a url is enough. */ -}}
-<div class="sources">
-  <h2 class="sources__title">{{ T "sources" }}</h2>
-  <ul class="chips">
-    {{- range $i, $source := . }}
-    {{- if not (reflect.IsMap $source) }}
-      {{- $text := printf "%v" $source }}
-      {{- $source = cond (strings.HasPrefix $text "http") (dict "url" $text) (dict "name" $text) }}
-    {{- end }}
-    {{- $name := $source.name }}
-    {{- if and (not $name) $source.url }}
-      {{- /* No name: show the site. An address that cannot be read is shown whole. */ -}}
-      {{- $parsed := try (urls.Parse $source.url) }}
-      {{- $name = $source.url }}
-      {{- if not $parsed.Err }}{{ $name = $parsed.Value.Host | default $name }}{{ end }}
-    {{- end }}
-    {{- $type := "" }}
-    {{- if eq $source.type "official" }}{{ $type = T "official-source" }}{{ else if eq $source.type "media" }}{{ $type = T "media" }}{{ end }}
-    {{- with $name }}
-    <li class="peek{{ if eq $source.type "official" }} peek--official{{ end }}" data-peek>
-      {{- if $source.url }}
-      <a class="chip" href="{{ $source.url }}" rel="noopener external"{{ if $type }} aria-describedby="peek-{{ $i }}"{{ end }}>{{ . }}</a>
-      {{- else }}
-      <span class="chip" tabindex="0"{{ if $type }} aria-describedby="peek-{{ $i }}"{{ end }}>{{ . }}</span>
-      {{- end }}
-      {{- with $type }}
-      <span class="peek__tip" role="tooltip" id="peek-{{ $i }}"><span class="peek__type">{{ . }}</span> <span>{{ $name }}</span></span>
-      {{- end }}
+{{- /* "Sources (N)": a button that opens the list. Context: the `sources` list
+       of a post, each entry with name, url and type (media | official). A name
+       or a url is enough. Works without scripts; js/sources.js adds closing
+       with Escape or a click elsewhere. */ -}}
+{{- $rows := slice -}}
+{{- range . -}}
+  {{- $source := . -}}
+  {{- if not (reflect.IsMap .) -}}
+    {{- $text := printf "%v" . -}}
+    {{- $source = cond (strings.HasPrefix $text "http") (dict "url" $text) (dict "name" $text) -}}
+  {{- end -}}
+  {{- $name := strings.TrimSpace (printf "%v" ($source.name | default "")) -}}
+  {{- $url := $source.url | default "" -}}
+  {{- /* Never show an address: without a proper name, show the site. */ -}}
+  {{- if or (not $name) (findRE `^https?://` $name 1) -}}
+    {{- $parsed := try (urls.Parse ($url | default $name)) -}}
+    {{- $name = "" -}}
+    {{- if not $parsed.Err -}}{{- $name = strings.TrimPrefix "www." $parsed.Value.Host -}}{{- end -}}
+    {{- if and (not $name) $url -}}{{- $name = T "sources" -}}{{- end -}}
+  {{- end -}}
+  {{- if $name -}}{{- $rows = $rows | append (dict "name" $name "url" $url "type" $source.type) -}}{{- end -}}
+{{- end -}}
+{{- with $rows -}}
+<details class="sources" data-sources>
+  <summary class="button sources__button">{{ T "sources" }} ({{ len . }})</summary>
+  <ul class="sources__panel">
+    {{- range . }}
+    <li class="sources__row">
+      {{- if .url }}<a href="{{ .url }}" target="_blank" rel="noopener external" aria-describedby="new-tab">{{ .name }}</a>{{ else }}<span>{{ .name }}</span>{{ end }}
+      {{- if eq .type "official" }} <span class="tag tag--official">{{ T "official-source" }}</span>{{ else if eq .type "media" }} <span class="tag">{{ T "media" }}</span>{{ end -}}
     </li>
     {{- end }}
-    {{- end }}
   </ul>
-</div>
+  <span id="new-tab" hidden>{{ T "new-tab" }}</span>
+</details>
+{{- end -}}

@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: media
 translationKey: "2026-12-27-sudan-declares-ethiopia-an-aggressor-state-over-alleged-atta"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss", "type": "media"}, {"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%8a%d8%b9%d8%aa%d8%a8%d8%b1-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%af%d9%88%d9%84%d8%a9-%d9%85%d8%b9%d8%aa%d8%af%d9%8a%d8%a9-1862517.html", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss", "type": "media"}, {"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%8a%d8%b9%d8%aa%d8%a8%d8%b1-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%af%d9%88%d9%84%d8%a9-%d9%85%d8%b9%d8%aa%d8%af%d9%8a%d8%a9-1862517.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -30,7 +30,3 @@ L'Éthiopie accuse pour sa part le Soudan de soutenir des groupes rebelles éthi
 ## Questions sans réponse
 
 Les sources ne disent pas si l'Éthiopie a réagi à la déclaration du Conseil ou aux allégations concernant l'attaque du 25 décembre. Elles ne donnent pas non plus de précisions sur d'éventuelles victimes, sur la nature de l'attaque ni sur la forme que pourraient prendre les poursuites judiciaires annoncées.
-
-**Sources**
-- Al Jazeera : https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss
-- Hespress : https://www.hespress.com/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%8a%d8%b9%d8%aa%d8%a8%d8%b1-%d8%a5%d8%ab%d9%8a%d9%88%d8%a8%d9%8a%d8%a7-%d8%af%d9%88%d9%84%d8%a9-%d9%85%d8%b9%d8%aa%d8%af%d9%8a%d8%a9-1862517.html

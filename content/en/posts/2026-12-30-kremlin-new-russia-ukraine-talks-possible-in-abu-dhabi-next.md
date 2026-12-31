@@ -39,7 +39,3 @@ Cuba has long been a point of friction between Moscow and Washington, dating to 
 ## What remains unclear
 
 The reports offer no date for the proposed Abu Dhabi meeting, and they do not say whether Ukraine has agreed to attend. Ushakov's description of the call reflects the Kremlin's account, and the sources provided do not include a detailed readout from Washington or Kyiv.
-
-## Sources
-
-- Al-Monitor / Reuters: https://www.al-monitor.com/originals/2026/12/us-working-new-round-russia-ukraine-peace-talks-january-kremlin-says

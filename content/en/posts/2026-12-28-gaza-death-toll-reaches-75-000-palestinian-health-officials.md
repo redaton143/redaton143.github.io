@@ -22,6 +22,3 @@ The entry does not attribute this detail to the ministry or to any other named s
 The entry is brief. It offers no further detail on the breakdown of the toll, the period it covers, or any response from other parties. Those points are therefore not addressed here.
 
 *Note: The source material is limited to a short live-blog entry, so this report is shorter than the requested length. Anything beyond what the entry states would be unsupported.*
-
-**Sources**
-- Middle East Eye, "Palestinian death toll in Gaza reaches 75,000: Health Ministry" (live blog entry, 28 December 2026): https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-death-toll-gaza-reached-75000-health-ministry

@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-27-beirut-airport-suspends-flights-as-hezbollah-backers-block-r"
-sources: [{"name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit", "type": "media"}]
+sources: [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit", "type": "media"}]
 needs_review: false
 ---
 
@@ -48,8 +48,3 @@ needs_review: false
 وفي سياق منفصل، قال الجيش الإسرائيلي يوم السبت إنه استهدف رئيس أركان حزب الله بلال أبو عيسى في غارة جوية على مبنى سكني جنوب بيروت، بحسب هيئة الإذاعة البريطانية. ولم يتم تأكيد هذا الادعاء.
 
 ولم تشر هيئة الإذاعة البريطانية ولا وكالة الصحافة الفرنسية إلى أي مؤشر على التوصل إلى حل.
-
-**المصادر**
-- https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss
-- https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade
-- https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit

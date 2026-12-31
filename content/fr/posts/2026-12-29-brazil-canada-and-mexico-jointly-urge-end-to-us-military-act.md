@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: primary
 translationKey: "2026-12-29-brazil-canada-and-mexico-jointly-urge-end-to-us-military-act"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss", "type": "media"}]
 needs_review: false
 ---
 
@@ -36,7 +36,3 @@ Le Canada et le Brésil ont également convenu d'entamer des négociations en vu
 Depuis le retour de Trump au pouvoir l'an dernier, les trois pays ont dû gérer des relations tendues avec le président américain. Selon Al Jazeera, ses droits de douane et sa politique étrangère de plus en plus conflictuelle ont conduit les gouvernements de la région à repenser leurs relations économiques et diplomatiques.
 
 M. Carney est un défenseur de premier plan de la coopération entre les puissances dites intermédiaires. Il soutient que les pays doivent travailler ensemble pour protéger leurs intérêts dans un contexte d'incertitude géopolitique.
-
-## Sources
-
-- Al Jazeera: https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss

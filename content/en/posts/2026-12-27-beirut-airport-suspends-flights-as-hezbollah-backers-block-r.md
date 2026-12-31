@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-27-beirut-airport-suspends-flights-as-hezbollah-backers-block-r"
-sources: [{"name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit", "type": "media"}]
+sources: [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit", "type": "media"}]
 needs_review: false
 ---
 
@@ -48,8 +48,3 @@ Public anger has also grown. The BBC reported that the burning of a Christmas tr
 Separately, the Israeli military said on Saturday that it had targeted Hezbollah chief of staff Bilal Abu Issa in an air strike on an apartment block south of Beirut, the BBC reported. The claim had not been confirmed.
 
 Neither the BBC nor AFP reported any sign of a resolution.
-
-**Sources**
-- https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss
-- https://www.al-monitor.com/originals/2026/12/beirut-airport-suspends-sunday-morning-flights-hezbollah-supporters-blockade
-- https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-airline-cancels-more-30-flights-due-hezbollah-sit

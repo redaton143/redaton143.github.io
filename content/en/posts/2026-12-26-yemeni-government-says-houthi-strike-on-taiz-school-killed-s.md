@@ -7,7 +7,7 @@ importance: 6
 section: middle-east
 basis: media
 translationKey: "2026-12-26-yemeni-government-says-houthi-strike-on-taiz-school-killed-s"
-sources: [{"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces", "type": "media"}]
+sources: [{"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ The conflict has also reached Saudi Arabia. Saudi authorities said debris from a
 The Houthis said they struck two power stations in the Saudi capital. They warned of further escalation until Saudi Arabia ends its attacks and its blockade of their ports.
 
 The Guardian described the escalation as one of several spillovers from the US-Iran war, which has seen Gulf states and their oil infrastructure come under fire.
-
-## Sources
-- https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz
-- https://www.middleeasteye.net/live-blog/live-blog-update/houthis-kill-seven-yemens-taiz-say-yemeni-armed-forces

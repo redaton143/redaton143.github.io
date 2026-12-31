@@ -7,7 +7,7 @@ importance: 7
 section: middle-east
 basis: media
 translationKey: "2026-12-26-israel-strikes-senior-hezbollah-commander-south-of-beirut"
-sources: [{"name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss", "type": "media"}, {"name": "Middle East and north Africa | The Guardian", "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire", "type": "media"}, {"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss", "type": "media"}, {"name": "HESPRESS English – Morocco News", "url": "https://en.hespress.com/151820-israel-says-struck-senior-hezbollah-military-official-in-central-lebanon.html", "type": "media"}]
+sources: [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss", "type": "media"}, {"name": "The Guardian", "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire", "type": "media"}, {"name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss", "type": "media"}, {"name": "Hespress", "url": "https://en.hespress.com/151820-israel-says-struck-senior-hezbollah-military-official-in-central-lebanon.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -46,9 +46,3 @@ Hezbollah says limits on its weapons threaten its existence.
 ## Casualties
 
 According to the Lebanese health ministry, which does not distinguish between combatants and civilians, at least 4,390 people have been killed in Israeli attacks in Lebanon since March. Israeli authorities say at least 41 soldiers have died in Lebanon.
-
-**Sources**
-- BBC: https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss
-- The Guardian: https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire
-- Al Jazeera: https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss
-- Hespress: https://en.hespress.com/151820-israel-says-struck-senior-hezbollah-military-official-in-central-lebanon.html

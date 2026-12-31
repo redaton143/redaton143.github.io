@@ -7,7 +7,7 @@ importance: 6
 section: world
 basis: primary
 translationKey: "2026-12-29-syrian-court-sentences-ex-military-police-head-to-death-for"
-sources: [{"name": "BBC News", "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss", "type": "media"}]
+sources: [{"name": "BBC", "url": "https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss", "type": "media"}]
 needs_review: false
 ---
 
@@ -40,6 +40,3 @@ needs_review: false
 ## سقوط الأسد والحكم عليه
 
 فرّ الأسد من دمشق إلى موسكو مع عائلته بعد سقوط حكومته. وفي آب/أغسطس، حكمت محكمة سورية عليه بالإعدام غيابياً، وأدانته بارتكاب جرائم حرب وجرائم ضد الإنسانية خلال الحرب الأهلية.
-
-## المصادر
-- بي بي سي نيوز: https://www.bbc.co.uk/news/articles/cqz00m7vnzl1o?at_medium=RSS&at_campaign=rss

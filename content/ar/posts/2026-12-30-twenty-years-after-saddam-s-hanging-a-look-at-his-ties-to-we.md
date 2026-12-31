@@ -7,7 +7,7 @@ importance: 4
 section: world
 basis: media
 translationKey: "2026-12-30-twenty-years-after-saddam-s-hanging-a-look-at-his-ties-to-we"
-sources: [{"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/20-years-after-saddam-hussein-iraq-still-struggling-to-find-political-and-economic-stability", "type": "media"}, {"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-saddam-hussein-l-ami-des-grandes-puissances-devenu-l-ennemi-%C3%A0-abattre", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/en/20-years-after-saddam-hussein-iraq-still-struggling-to-find-political-and-economic-stability", "type": "media"}, {"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-irak-saddam-hussein-l-ami-des-grandes-puissances-devenu-l-ennemi-%C3%A0-abattre", "type": "media"}]
 needs_review: false
 ---
 
@@ -42,7 +42,3 @@ needs_review: false
 ## حدود المصادر المتاحة
 
 ينقطع نص RFI المتاح لهذا المقال عند بدء وصف كيفية تدهور العلاقات، ولذلك لا يتناول سنوات صدام حسين اللاحقة بوصفه منبوذًا. أما صفحة فرانس 24 المتاحة فلم تقدّم أي نص يتجاوز عنوانها.
-
-**المصادر**
-- RFI: https://www.rfi.fr/fr/moyen-orient/20261230-irak-saddam-hussein-l-ami-des-grandes-puissances-devenu-l-ennemi-%C3%A0-abattre
-- France 24: https://www.france24.com/en/20-years-after-saddam-hussein-iraq-still-struggling-to-find-political-and-economic-stability

@@ -7,7 +7,7 @@ importance: 6
 section: world
 basis: primary
 translationKey: "2026-12-30-cardinal-lopez-romero-steps-down-as-rabat-archbishop-vatican"
-sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/cardinal-accused-sexually-assaulting-women-steps-down-archbishop", "type": "media"}, {"name": "Hespress – هسبريس جريدة إلكترونية مغربية", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a3%d8%b3%d8%a7%d9%82%d9%81%d8%a9-%d8%a7%d9%84-1864099.html", "type": "media"}]
+sources: [{"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/cardinal-accused-sexually-assaulting-women-steps-down-archbishop", "type": "media"}, {"name": "Hespress", "url": "https://www.hespress.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a3%d8%b3%d8%a7%d9%82%d9%81%d8%a9-%d8%a7%d9%84-1864099.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -44,7 +44,3 @@ Après la mort du pape François, certains observateurs du Vatican le considéra
 Cette démission intervient alors que l'Église catholique continue de faire face aux répercussions de décennies de scandales d'abus commis par des membres du clergé. François avait promis une tolérance zéro et créé une commission vaticane pour la protection des mineurs, qui a commencé à publier des rapports annuels en 2024.
 
 Son dernier rapport, publié plus tôt ce mois-ci, critique vivement la manière dont l'Église traite les survivants, qui ont décrit des « manipulations et du gaslighting » destinés à les faire taire, selon Al-Monitor. Le mois dernier au Pérou, le pape Léon a évoqué la « douleur » causée par les abus du clergé et a déclaré que l'Église devait réparer ses torts envers les victimes.
-
-**Sources**
-- https://www.al-monitor.com/originals/2026/12/cardinal-accused-sexually-assaulting-women-steps-down-archbishop
-- https://www.hespress.com/%d8%a7%d9%84%d9%81%d8%a7%d8%aa%d9%8a%d9%83%d8%a7%d9%86-%d9%8a%d8%b9%d9%84%d9%86-%d8%a7%d8%b3%d8%aa%d9%82%d8%a7%d9%84%d8%a9-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a3%d8%b3%d8%a7%d9%82%d9%81%d8%a9-%d8%a7%d9%84-1864099.html

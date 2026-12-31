@@ -22,6 +22,3 @@ L'entrée n'attribue ce détail ni au ministère ni à aucune autre source nomm�
 L'entrée est brève. Elle ne fournit aucun autre détail sur la répartition du bilan, sur la période couverte ou sur une éventuelle réaction d'autres parties. Ces points ne sont donc pas abordés ici.
 
 *Note : la source se limite à une courte entrée de direct ; cet article est donc plus court que la longueur demandée. Tout ce qui irait au-delà de ce que dit l'entrée ne reposerait sur rien.*
-
-**Sources**
-- Middle East Eye, « Palestinian death toll in Gaza reaches 75,000: Health Ministry » (entrée de direct, 28 décembre 2026) : https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-death-toll-gaza-reached-75000-health-ministry

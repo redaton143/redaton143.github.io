@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: media
 translationKey: "2026-12-28-cuba-cuts-ties-with-us-after-air-strike-un-chief-condemns-at"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss", "type": "media"}, {"name": "HESPRESS English – Morocco News", "url": "https://en.hespress.com/151889-us-strikes-on-cuba-a-violation-of-international-law-un-chief.html", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss", "type": "media"}, {"name": "Hespress", "url": "https://en.hespress.com/151889-us-strikes-on-cuba-a-violation-of-international-law-un-chief.html", "type": "media"}]
 needs_review: false
 ---
 
@@ -32,7 +32,3 @@ needs_review: false
 ويُعد تعليق رحلات إعادة المهاجرين الإجراء الملموس الوحيد، إلى جانب القطيعة الدبلوماسية، الذي تذكره التقارير. ولا تقدم أي معلومات عن المدة المتوقعة للتعليق أو عدد الأشخاص الذين قد يتأثرون به.
 
 يعتمد هذا المقال على ملخص مصور قصير وعلى خبر موجز على غرار برقيات الوكالات. ولم تتوفر في المصادر تفاصيل إضافية، بما في ذلك أي رد أمريكي.
-
-## المصادر
-- الجزيرة، "'Treacherous attack': Cuba severs diplomatic ties with US"، 28 ديسمبر 2026: https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss
-- هسبريس، "US strikes on Cuba a violation of international law: UN chief": https://en.hespress.com/151889-us-strikes-on-cuba-a-violation-of-international-law-un-chief.html

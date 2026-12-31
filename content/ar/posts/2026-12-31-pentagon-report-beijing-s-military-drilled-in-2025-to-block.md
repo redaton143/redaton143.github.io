@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: primary
 translationKey: "2026-12-31-pentagon-report-beijing-s-military-drilled-in-2025-to-block"
-sources: [{"name": "US Top News and Analysis", "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html", "type": "media"}]
+sources: [{"name": "CNBC", "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html", "type": "media"}]
 needs_review: false
 fact_check: passed
 ---
@@ -51,6 +51,3 @@ fact_check: passed
 وقال مسؤول أمريكي لشبكة «سي إن بي سي» إن السياسة لم تتغير وإن واشنطن تعارض أي تغيير أحادي للوضع القائم.
 
 وكانت حزمة أسلحة مقترحة لتايوان بقيمة 14 مليار دولار لا تزال بانتظار الإخطار الرسمي للكونغرس في منتصف ديسمبر. ووصفها ترامب بأنها «ورقة مساومة».
-
-**المصادر**
-- https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html

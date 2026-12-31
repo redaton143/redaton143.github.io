@@ -7,7 +7,7 @@ importance: 6
 section: sport
 basis: media
 translationKey: "2026-12-30-england-and-south-africa-level-at-1-1-before-newlands-series"
-sources: [{"name": "SkySports | News", "url": "https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider", "type": "media"}]
+sources: [{"name": "Sky Sports", "url": "https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider", "type": "media"}]
 needs_review: false
 ---
 
@@ -42,6 +42,3 @@ needs_review: false
 رأى تحليل «سكاي سبورتس» أن إنجلترا بحاجة إلى تغيير في العقلية في اللحظات الحاسمة. واقترح أن ملعب نيولاندز، الذي يُتوقع أن يكون أقل ارتدادًا من ملعب سنتشوريون، قد يساعدها.
 
 تبدأ المباراة في الساعة 8:30 صباحًا بتوقيت المملكة المتحدة يوم الأحد.
-
-**المصادر**
-- https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider

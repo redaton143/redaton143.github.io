@@ -18,6 +18,7 @@ rss = "RSS feed"
 
 # Front page and lists
 also-today = "Also today"
+read-story = "Read the story"
 all-stories = "All stories in the archive"
 no-stories = "No stories yet."
 newer = "Newer"
@@ -51,6 +52,7 @@ nav-sections = "Sections"
 nav-language = "Language"
 nav-footer = "About this site"
 nav-pages = "Pages"
+new-tab = "opens in a new tab"
 
 # 404
 not-found = "Page not found"

@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: primary
 translationKey: "2026-12-29-brazil-canada-and-mexico-jointly-urge-end-to-us-military-act"
-sources: [{"name": "Al Jazeera – Breaking News, World News and Video from Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss", "type": "media"}]
+sources: [{"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss", "type": "media"}]
 needs_review: false
 ---
 
@@ -36,7 +36,3 @@ needs_review: false
 منذ عودة ترامب إلى السلطة العام الماضي، اضطرت الدول الثلاث إلى التعامل مع علاقات متوترة مع الرئيس الأمريكي. ووفقًا للجزيرة، دفعت الرسوم الجمركية التي فرضها وسياسته الخارجية الأكثر مواجهة حكومات المنطقة إلى إعادة التفكير في علاقاتها الاقتصادية والدبلوماسية.
 
 وكان كارني من أبرز المدافعين عن التعاون بين ما يُسمى القوى المتوسطة. وقد رأى أن على الدول أن تعمل معًا لحماية مصالحها وسط حالة عدم اليقين الجيوسياسي.
-
-## المصادر
-
-- الجزيرة: https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss

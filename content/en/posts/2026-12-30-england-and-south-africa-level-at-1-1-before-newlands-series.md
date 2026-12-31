@@ -7,7 +7,7 @@ importance: 6
 section: sport
 basis: media
 translationKey: "2026-12-30-england-and-south-africa-level-at-1-1-before-newlands-series"
-sources: [{"name": "SkySports | News", "url": "https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider", "type": "media"}]
+sources: [{"name": "Sky Sports", "url": "https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider", "type": "media"}]
 needs_review: false
 ---
 
@@ -42,6 +42,3 @@ The coach said in a press conference that there would be discussions about movin
 Sky Sports' analysis argued England need a change of mindset in key moments. It suggested the Newlands pitch, which it expects to be less bouncy than Centurion's, could help them.
 
 The match starts at 8.30am UK time on Sunday.
-
-**Sources**
-- https://www.skysports.com/cricket/news/12040/13628591/englands-batting-malfunctions-in-second-test-and-stephen-flemings-side-can-learn-from-south-africas-temba-bavuma-ahead-of-cape-town-decider

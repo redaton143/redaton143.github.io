@@ -7,7 +7,7 @@ importance: 7
 section: world
 basis: media
 translationKey: "2026-12-30-israel-says-it-hit-hezbollah-bound-weapons-near-tripoli-leba"
-sources: [{"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended", "type": "media"}]
+sources: [{"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah", "type": "media"}, {"name": "AL-MONITOR: The Pulse of The Middle East", "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah", "type": "media"}, {"name": "Section Feed", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended", "type": "media"}]
 needs_review: false
 ---
 
@@ -34,8 +34,3 @@ needs_review: false
 تأتي الضربة بعد أيام من قيام إسرائيل بقتل أبرز قائد عسكري في حزب الله، الذي حددته RFI باسم بلال أبو عيسى، في ضربة قرب بيروت. وذكرت RFI أن إسرائيل صعّدت عملياتها العسكرية في لبنان منذ تولي غادي آيزنكوت رئاسة الوزراء في 10 ديسمبر.
 
 وقالت رويترز إن مسؤولين أمنيين سوريين ولبنانيين أبلغوها سابقًا بأن حزب الله لا يزال يُبقي بعض طرق تهريب الأسلحة من سوريا مفتوحة. وينطبق ذلك حتى بعد سقوط الرئيس السوري بشار الأسد في ديسمبر 2024.
-
-**المصادر**
-- https://www.rfi.fr/fr/moyen-orient/20261230-liban-l-arm%C3%A9e-isra%C3%A9lienne-dit-avoir-frapp%C3%A9-un-v%C3%A9hicule-transportant-des-armes-pour-le-hezbollah
-- https://www.al-monitor.com/originals/2026/12/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah
-- https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-it-struck-weapons-shipment-lebanon-intended

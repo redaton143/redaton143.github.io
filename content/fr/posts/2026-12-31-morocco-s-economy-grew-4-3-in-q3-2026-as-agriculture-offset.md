@@ -7,7 +7,7 @@ importance: 7
 section: finance
 basis: primary
 translationKey: "2026-12-31-morocco-s-economy-grew-4-3-in-q3-2026-as-agriculture-offset"
-sources: [{"name": "HESPRESS English – Morocco News", "url": "https://en.hespress.com/152053-agriculture-drives-moroccos-growth-to-4-3-as-industry-contracts.html", "type": "media"}]
+sources: [{"name": "Hespress", "url": "https://en.hespress.com/152053-agriculture-drives-moroccos-growth-to-4-3-as-industry-contracts.html", "type": "media"}]
 needs_review: false
 fact_check: passed
 ---
@@ -41,6 +41,3 @@ Ces chiffres interviennent alors que Bank Al-Maghrib, la banque centrale, prévo
 Il s'agit de projections de la banque centrale, et non de résultats constatés.
 
 Les données font état d'une expansion inégale. Le taux de croissance global a été tiré en grande partie par l'agriculture et les dépenses des ménages, tandis que les mines, l'industrie manufacturière et la construction ont perdu de l'élan par rapport à l'an dernier.
-
-**Sources**
-- Hespress English : https://en.hespress.com/152053-agriculture-drives-moroccos-growth-to-4-3-as-industry-contracts.html

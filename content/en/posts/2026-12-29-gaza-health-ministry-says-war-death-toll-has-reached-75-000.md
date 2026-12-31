@@ -7,7 +7,7 @@ importance: 7
 section: middle-east
 basis: media
 translationKey: "2026-12-29-gaza-health-ministry-says-war-death-toll-has-reached-75-000"
-sources: [{"name": "Latest news from the Middle East, daily international news reports - France 24", "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says", "type": "media"}, {"name": "HESPRESS English – Morocco News", "url": "https://en.hespress.com/151920-gaza-war-death-toll-reaches-75000-health-ministry.html", "type": "media"}, {"name": "L'actualité économique et politique au Moyen Orient - RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9", "type": "media"}]
+sources: [{"name": "France 24", "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says", "type": "media"}, {"name": "Hespress", "url": "https://en.hespress.com/151920-gaza-war-death-toll-reaches-75000-health-ministry.html", "type": "media"}, {"name": "RFI", "url": "https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9", "type": "media"}]
 needs_review: false
 ---
 
@@ -48,8 +48,3 @@ An AFP tally based on ministry data counts at least 85 of those deaths since Gad
 ## Israeli casualties
 
 The October 7, 2023 Hamas-led attack that triggered the war killed 1,221 people on the Israeli side, mostly civilians, according to an AFP tally based on official figures. Israel has reported seven soldiers and one private contractor killed since the ceasefire began.
-
-## Sources
-- https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says
-- https://en.hespress.com/151920-gaza-war-death-toll-reaches-75000-health-ministry.html
-- https://www.rfi.fr/fr/moyen-orient/20261228-palestine-le-bilan-des-morts-%C3%A0-gaza-atteint-75-000-personnes-selon-le-minist%C3%A8re-de-la-sant%C3%A9
