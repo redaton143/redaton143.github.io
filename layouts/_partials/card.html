@@ -5,6 +5,8 @@
        rank   place on the front page, 0 first (order of the staged fade-in)
        ratio  crop of the image: "16-9", "3-2" or "4-3"; none = text only
        sizes  the sizes attribute of the image
+       excerpt  true = the opening of the article and a link, in place of the
+              description
        dwell  true = enlarges under a resting pointer or keyboard focus */ -}}
 {{- $page := .page -}}
 {{- $level := .level | default 2 -}}
@@ -17,8 +19,13 @@
       {{- if in (slice "record" "row") .style }}{{ if eq $page.Params.basis "primary" }} <span class="official">{{ T "official-source" }}</span>{{ end }}{{ end -}}
     </p>
     <h{{ $level }} class="card__title"><a href="{{ $page.RelPermalink }}" data-read>{{ $page.Title }}</a></h{{ $level }}>
-    {{- with $page.Description }}
+    {{- $excerpt := "" }}
+    {{- if .excerpt }}{{ $excerpt = partial "func/excerpt.html" $page }}{{ end }}
+    {{- with $excerpt | default $page.Description }}
     <p class="card__deck">{{ . }}</p>
+    {{- end }}
+    {{- if .excerpt }}
+    <p class="card__more"><a href="{{ $page.RelPermalink }}" data-read>{{ T "read-story" }}<span class="vh"> {{ $page.Title }}</span></a></p>
     {{- end }}
     <p class="card__date">{{ partial "date.html" (dict "page" $page "card" true) }}</p>
   </div>

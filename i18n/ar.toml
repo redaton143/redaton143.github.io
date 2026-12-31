@@ -19,6 +19,7 @@ rss = "خلاصة RSS"
 
 # Front page and lists
 also-today = "أيضًا اليوم"
+read-story = "اقرأ المقال"
 all-stories = "كل المقالات في الأرشيف"
 no-stories = "لا توجد مقالات بعد."
 newer = "الأحدث"
@@ -52,6 +53,7 @@ nav-sections = "الأقسام"
 nav-language = "اللغة"
 nav-footer = "عن الموقع"
 nav-pages = "الصفحات"
+new-tab = "يفتح في علامة تبويب جديدة"
 
 # 404
 not-found = "الصفحة غير موجودة"

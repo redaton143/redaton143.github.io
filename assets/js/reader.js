@@ -2,7 +2,7 @@
 // shows its <article> over the list, growing from the card. The address follows,
 // so Back, Forward, reload and sharing work as with a normal page.
 import { calm } from './motion.js';
-import { dismissPeek } from './peek.js';
+import { closeSources } from './sources.js';
 import { stopListening, trackProgress } from './tools.js';
 
 const DURATION = 480;
@@ -133,7 +133,7 @@ if (reader && typeof reader.showModal === 'function') {
 
   reader.addEventListener('cancel', (event) => { // Escape
     event.preventDefault();
-    if (!dismissPeek() && current) leave();
+    if (!closeSources() && current) leave();
   });
 
   // A browser may close a dialog by itself when Escape is pressed repeatedly.

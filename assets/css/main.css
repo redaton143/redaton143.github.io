@@ -146,11 +146,11 @@ img {
 .button[aria-disabled="true"] { color: var(--muted); border-style: dashed; cursor: default; }
 
 /* Small capitals. Arabic has none, and letter-spacing would break its joins. */
-.kicker, .bar__links, .also__title, .related__title, .foot__links, .sources__title, .pager {
+.kicker, .bar__links, .also__title, .related__title, .foot__links, .pager {
   font-variant-caps: all-small-caps;
   letter-spacing: .05em;
 }
-:lang(ar) :is(.kicker, .bar__links, .also__title, .related__title, .foot__links, .sources__title, .pager) {
+:lang(ar) :is(.kicker, .bar__links, .also__title, .related__title, .foot__links, .pager) {
   font-variant-caps: normal;
   letter-spacing: 0;
 }
@@ -364,7 +364,17 @@ figcaption:lang(ar) { line-height: 1.7; }
 }
 
 .card--lead .card__title { font-size: clamp(1.8rem, 3.4vw, 2.75rem); }
-.card--lead .card__deck { font-size: 1.15rem; }
+.card--lead .card__deck { margin-block-start: .7rem; font-size: 1.18rem; line-height: 1.55; }
+.card--lead .card__deck:lang(ar) { font-size: 1.25rem; line-height: 1.9; }
+.card__more { margin-block-start: .6rem; font-weight: 600; }
+.card__more a { position: relative; text-underline-offset: .2em; }   /* above the card link */
+.card--brief .card__deck {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
 
 .also__title, .related__title { font-size: 1.35rem; font-family: var(--font-body); font-weight: 600; }
 :is(.also__title, .related__title):lang(ar) { font-size: 1.1rem; }
@@ -382,10 +392,16 @@ figcaption:lang(ar) { line-height: 1.7; }
 .more a { text-underline-offset: .2em; }
 
 @media (min-width: 700px) {
-  .front__second { display: grid; grid-template-columns: 2fr 1fr; }
+  .front__second { display: grid; grid-template-columns: 3fr 2fr; }
   .front__second--alone { display: block; }
   .front__second > .card--lead { padding-inline-end: var(--gap); }
   .front__second--alone > .card--lead { padding-inline-end: 0; }
+  /* The link and the date stand at the foot of the column, so that it ends
+     level with "Also today" when it is the shorter one. */
+  .card--lead, .card--lead .card__head { display: flex; flex-direction: column; }
+  .card--lead .card__head { flex: auto; }
+  .card--lead .card__deck { margin-block-end: .6rem; }
+  .card--lead .card__more { margin-block-start: auto; }
   .also { padding-inline-start: var(--gap); border-inline-start: var(--rule); }
 
   .columns { display: grid; grid-template-columns: repeat(3, 1fr); }
@@ -400,6 +416,12 @@ figcaption:lang(ar) { line-height: 1.7; }
   .columns > .card:nth-child(3n+1) { padding-inline-start: 0; border-inline-start: 0; }
   .columns > .card:nth-child(3n) { padding-inline-end: 0; }
   .columns--grid { row-gap: 2.5rem; }
+}
+
+@media (min-width: 960px) {
+  .front__second { grid-template-columns: 2fr 1fr; }
+  .card--lead .card__deck { font-size: 1.3rem; line-height: 1.6; }
+  .card--lead .card__deck:lang(ar) { font-size: 1.4rem; line-height: 1.95; }
 }
 
 /* ---------- Resting on a card enlarges it ---------- */
@@ -469,6 +491,7 @@ figcaption:lang(ar) { line-height: 1.7; }
 .held { margin-block-end: 1rem; padding: .4rem .8rem; border: 2px solid var(--red); color: var(--red); font-weight: 600; }
 
 .story__meta {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -518,44 +541,55 @@ figcaption:lang(ar) { line-height: 1.7; }
 .text section { margin-block-start: 1.6rem; }
 .text section h2 { margin-block-end: .3rem; }
 
-/* ---------- Source chips ---------- */
+/* ---------- Sources button ---------- */
 
-.sources { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3rem .9rem; margin-block-start: .8rem; }
-.sources__title { font: 600 1.1rem/1.4 var(--font-body); font-variant-caps: all-small-caps; }
-.sources__title:lang(ar) { font-size: .95rem; font-variant-caps: normal; }
-.chips { position: relative; display: flex; flex-wrap: wrap; gap: .4rem; }
-.chip {
-  display: block;
-  padding: .15rem .65rem;
-  background: var(--shade);
-  border: 1px solid var(--shade);
-  font-size: .92rem;
-  text-decoration: none;
+.sources { position: relative; }
+.sources__button { display: flex; align-items: center; gap: .5em; list-style: none; }
+.sources__button::-webkit-details-marker { display: none; }
+.sources__button::after {
+  content: "";
+  inline-size: .4em;
+  block-size: .4em;
+  margin-block-start: -.2em;
+  border: solid;
+  border-width: 0 2px 2px 0;
+  rotate: 45deg;
 }
-.chip[href] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
-.peek--official .chip { border-color: var(--red); }
+.sources[open] > .sources__button { background: var(--shade); }
+.sources[open] > .sources__button::after { margin-block-start: .25em; rotate: 225deg; }
 
-.peek__tip {
+.sources__panel {
   position: absolute;
-  inset-block-start: 100%;
+  inset-block-start: calc(100% + 6px);
   inset-inline-start: 0;
   z-index: 8;
   inline-size: max-content;
-  max-inline-size: min(100%, 22rem);
-  padding: .4rem .75rem;
-  background: var(--ink);
-  color: var(--bg);
-  font-size: .9rem;
-  visibility: hidden;
-  opacity: 0;
-  transition: opacity .15s, visibility .15s;
+  min-inline-size: 15rem;
+  max-inline-size: 22rem;
+  padding: .3rem .9rem;
+  background: var(--bg);
+  border: 1px solid var(--ink);
+  box-shadow: 0 10px 34px rgb(0 0 0 / .28);
 }
-.peek__type { display: block; font-weight: 600; }
-.peek:is(:hover, :focus-within, .is-open):not(.is-dismissed) .peek__tip { visibility: visible; opacity: 1; }
+.sources__row { display: flex; align-items: baseline; justify-content: space-between; gap: 1.2rem; padding-block: .4rem; }
+.sources__row + .sources__row { border-block-start: var(--rule); }
+.sources__row a { text-underline-offset: .2em; }
+.tag {
+  flex: none;
+  padding-inline: .45em;
+  border: 1px solid;
+  color: var(--muted);
+  font-size: .78rem;
+  line-height: 1.5;
+}
+.tag--official { color: var(--red); }
 
-@media (min-width: 700px) {
-  .peek { position: relative; }
-  .peek__tip { max-inline-size: 22rem; }
+@media (max-width: 699.98px) {   /* under the button, as wide as the page */
+  .sources { position: static; }
+  .sources__panel { inset-block-start: auto; inset-inline: 0; inline-size: auto; max-inline-size: none; margin-block-start: 6px; }
+}
+@media (min-width: 700px) and (max-width: 959.98px) {   /* after "Also in" it opens inwards */
+  .story__langs + .sources .sources__panel { inset-inline: auto 0; }
 }
 
 /* ---------- Reader overlay ---------- */
@@ -665,4 +699,10 @@ html.is-reading { overflow: hidden; scrollbar-gutter: stable; }
 
 @media print {
   .strip, .bar, .tools, .foot nav, .progress, .skip { display: none; }
+  /* On paper the sources are always listed. */
+  .sources { flex-basis: 100%; }
+  .sources__button { min-block-size: 0; padding: 0; border: 0; }
+  .sources__button::after { content: none; }
+  .sources::details-content { content-visibility: visible; block-size: auto; }
+  .sources__panel { position: static; padding: 0; border: 0; box-shadow: none; }
 }

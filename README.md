@@ -47,7 +47,11 @@ image:
   licence: "CC BY 4.0"
 ```
 
-An article with a `sources` list should not repeat its sources at the end of the text.
+The `sources` list opens from the "Sources (N)" button under the headline, so the text should
+not end with a list of its own. Use short names (`Reuters`, not the title of its feed).
+
+The second story on the front page shows the opening of its text, 60 to 80 words, in place of
+the description. An article without an image leaves no space for one.
 
 ## Common tasks
 

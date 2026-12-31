@@ -1,0 +1,32 @@
+{{- /* The opening of an article as plain text: whole sentences, about 60 to 80
+       words. Goes on into the next paragraphs when the first is short. Leaves
+       out subheadings, lists, quotes and notes. Empty when there is no text. */ -}}
+{{- $min := 60 -}}
+{{- $max := 80 -}}
+{{- /* A full stop after one of these does not end a sentence, nor does one
+       after a single letter (U.S., J. Smith). */ -}}
+{{- $short := `Mr|Mrs|Ms|Dr|St|No|Lt|Jr|Sr|Gen|Sen|Rep|Gov|Col|Sgt|Capt|Cpt|Prof|Rev|Hon|Inc|Corp|Ltd|Co|vs|etc|cf|art|env|approx|Jan|Feb|Aug|Sept|Sep|Oct|Nov|Dec|janv|févr|juil|déc|MM|د|م` -}}
+{{- $html := replaceRE `(?s)<(blockquote|ul|ol|table|figure|pre)\b.*?</(blockquote|ul|ol|table|figure|pre)>` "" .Content -}}
+{{- $sentences := slice -}}
+{{- range findRESubmatch `(?s)<p[^>]*>(.*?)</p>` $html -}}
+  {{- $inner := strings.TrimSpace (index . 1) -}}
+  {{- $text := $inner | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+  {{- /* A paragraph all in bold is a subheading, all in italics a note. */ -}}
+  {{- $aside := findRE `(?s)^<(strong|em)>[^<]*</(strong|em)>$` $inner 1 -}}
+  {{- if and (not $aside) (findRE `[.!?؟…]["'”’»)\]\s]*$` $text 1) -}}
+    {{- $marked := $text | replaceRE `([.!?؟…]["'”’»)\]]*(?:[\s\x{00a0}\x{202f}]»)?) (["'“‘«(\[]?[\s\x{00a0}\x{202f}]?[\p{Lu}\p{Arabic}\d])` "$1\n$2" -}}
+    {{- $marked = $marked | replaceRE (printf `((?:^|[\s("'“‘«.\x{2019}-])(?:%s|\p{L})\.)\n` $short) "$1 " -}}
+    {{- $sentences = $sentences | append (split $marked "\n") -}}
+  {{- end -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- $count := 0 -}}
+{{- range $sentences -}}
+  {{- $next := add $count (countwords .) -}}
+  {{- /* As much as fits. When that is under the minimum, take one more sentence
+         if this comes nearer to the aim. */ -}}
+  {{- if and $out (gt $next $max) (ge (sub $next $max) (sub $min $count)) -}}{{- break -}}{{- end -}}
+  {{- $out = $out | append . -}}
+  {{- $count = $next -}}
+{{- end -}}
+{{- return delimit $out " " -}}
