@@ -180,7 +180,7 @@ img {
 .langs { display: flex; gap: .9rem; }
 .langs a { display: block; padding-block: .3rem; text-underline-offset: .2em; }
 .langs a[aria-current] { font-weight: 600; text-decoration: none; }
-.langs [lang="ar"], .story__langs [lang="ar"] { font-family: "Noto Naskh Arabic", "Geeza Pro", serif; }
+.langs [lang="ar"] { font-family: "Noto Naskh Arabic", "Geeza Pro", serif; }
 
 .mast__row {
   display: grid;
@@ -501,8 +501,6 @@ figcaption:lang(ar) { line-height: 1.7; }
   border-block: var(--rule);
   font-size: .95rem;
 }
-.story__langs { display: flex; gap: .6em; }
-.story__langs a { text-underline-offset: .2em; }
 .tools { display: flex; gap: .8rem; margin-inline-start: auto; }
 .tools__size { display: flex; }
 .tools__size .button + .button { border-inline-start: 0; }
@@ -587,9 +585,6 @@ figcaption:lang(ar) { line-height: 1.7; }
 @media (max-width: 699.98px) {   /* under the button, as wide as the page */
   .sources { position: static; }
   .sources__panel { inset-block-start: auto; inset-inline: 0; inline-size: auto; max-inline-size: none; margin-block-start: 6px; }
-}
-@media (min-width: 700px) and (max-width: 959.98px) {   /* after "Also in" it opens inwards */
-  .story__langs + .sources .sources__panel { inset-inline: auto 0; }
 }
 
 /* ---------- Reader overlay ---------- */

@@ -1,6 +1,5 @@
 {{- /* The article. The reader overlay fetches the page and lifts this element
        out of it, so everything an article needs is inside. */ -}}
-{{- $page := . -}}
 {{- $desk := partial "func/desk.html" . -}}
 <article class="story" data-story>
   <header class="story__head">
@@ -15,15 +14,6 @@
     {{- end }}
     <div class="story__meta">
       {{ partial "date.html" (dict "page" .) }}
-      {{- $others := slice }}
-      {{- range partial "func/translations.html" . }}
-        {{- if and .same (ne .language.Name $page.Language.Name) }}{{ $others = $others | append . }}{{ end }}
-      {{- end }}
-      {{- with $others }}
-      <span class="story__langs">{{ T "also-in" }}
-        {{- range . }} <a href="{{ .page.RelPermalink }}" lang="{{ .language.Name }}" hreflang="{{ .language.Name }}" data-lang>{{ .language.Label }}</a>{{ end -}}
-      </span>
-      {{- end }}
       {{- with .Params.sources }}
       {{ partial "sources.html" . }}
       {{- end }}
