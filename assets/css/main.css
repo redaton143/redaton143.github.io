@@ -397,7 +397,7 @@ figcaption:lang(ar) { line-height: 1.7; }
   .front__second > .card--lead { padding-inline-end: var(--gap); }
   .front__second--alone > .card--lead { padding-inline-end: 0; }
   /* The link and the date stand at the foot of the column, so that it ends
-     level with "Also today" when it is the shorter one. */
+     level with the "also-today" block when it is the shorter one. */
   .card--lead, .card--lead .card__head { display: flex; flex-direction: column; }
   .card--lead .card__head { flex: auto; }
   .card--lead .card__deck { margin-block-end: .6rem; }
