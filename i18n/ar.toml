@@ -18,7 +18,7 @@ disclosure = "تُكتب المقالات بالذكاء الاصطناعي. ا�
 rss = "خلاصة RSS"
 
 # Front page and lists
-also-today = "أيضًا اليوم"
+also-today = "أخبار أخرى"
 read-story = "اقرأ المقال"
 all-stories = "كل المقالات في الأرشيف"
 no-stories = "لا توجد مقالات بعد."
@@ -30,7 +30,6 @@ page-of = "صفحة {{ .page }} من {{ .total }}"
 sources = "المصادر"
 official-source = "مصدر رسمي"
 media = "وسيلة إعلام"
-also-in = "متوفر أيضًا بـ"
 related = "المزيد حول هذا الموضوع"
 caption-illustration = "رسم توضيحي: مولَّد بالذكاء الاصطناعي، وليس صورة فوتوغرافية"
 caption-photo = "الصورة: {{ .credit }}"

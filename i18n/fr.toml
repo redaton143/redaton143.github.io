@@ -18,7 +18,7 @@ disclosure = "Les articles sont écrits avec l’IA. Les éditions française et
 rss = "Flux RSS"
 
 # Front page and lists
-also-today = "Aussi aujourd’hui"
+also-today = "À lire aussi"
 read-story = "Lire l’article"
 all-stories = "Tous les articles dans les archives"
 no-stories = "Aucun article pour l’instant."
@@ -30,7 +30,6 @@ page-of = "Page {{ .page }} sur {{ .total }}"
 sources = "Sources"
 official-source = "Source officielle"
 media = "Média"
-also-in = "Aussi en"
 related = "Sur le même sujet"
 caption-illustration = "Illustration : générée par IA, ce n’est pas une photographie"
 caption-photo = "Photo : {{ .credit }}"
